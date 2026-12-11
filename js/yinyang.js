@@ -663,15 +663,11 @@
       assemblyGroup.rotation.z =
         THREE.MathUtils.lerp(-0.1, 0.0, sphereFactor) + sim.mouseX * 0.04;
 
-      const isMobile = window.innerWidth < 768;
-      const targetX = isMobile
-        ? 0.0
-        : THREE.MathUtils.lerp(0.0, 1.55, sphereFactor);
-      const targetY = isMobile
-        ? THREE.MathUtils.lerp(-0.65, -0.75, sphereFactor)
-        : THREE.MathUtils.lerp(-0.55, -0.08, sphereFactor);
+      const targetX = 0.0;
+      const targetY = 0.0;
       assemblyGroup.position.set(targetX, targetY, 0);
 
+      const isMobile = window.innerWidth < 768;
       const baseCamZ = isMobile ? 15.0 : 11.4;
       camera.position.z = baseCamZ - explodeFactor * 2.5;
 

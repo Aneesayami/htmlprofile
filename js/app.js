@@ -208,7 +208,7 @@
 
   const HOME_ROLES_DATA = [
     {
-      period: "Sep 2024 — Present · Lainchour, Kathmandu",
+      period: "Sep 2024 — Present · Lainchour, Kathmandu, Nepal",
       title: "IME Life Insurance Company Limited",
       subtitle:
         "Digital Insurance Operations & Corporate Underwriting Management",
@@ -220,7 +220,7 @@
       ],
     },
     {
-      period: "Feb 2022 — Aug 2024 · Kathmandu, Nepal",
+      period: "Nov 2023 — June 2023 · samakhusi, Kathmandu, Nepal",
       title: "Satkar Saving & Credit Co-operative Ltd.",
       subtitle: "Front-Line Teller Operations & Member Account Services",
       bullets: [
@@ -230,23 +230,23 @@
       ],
     },
     {
-      period: "2020 — 2022 · Kathmandu, Nepal",
+      period: "March 2016 — Feb 2017 ·  Banshidhar Marg, Kathmandu, Nepal",
+      title: "Tech One Global Nepal Pvt Limited",
+      subtitle: "Administrative Operations & Customer Support",
+      bullets: [
+        "Followed up with customers and handled their queries",
+        "Developed and maintained the office filing system",
+        "Managed office supply orders and researched suppliers to identify cost-effective deals.",
+      ],
+    },
+    {
+      period: "March 2016 — Feb 2017 · Bagbazar, Kathmandu, Nepal",
       title: "Commercial Banking & Corporate Administration",
-      subtitle: "Centralized Trade Finance & Financial Administration",
+      subtitle: "Finance, Accounting & Organizational Management",
       bullets: [
         "Assisted with centralized trade finance documentation including Letters of Credit (LC) and Bank Guarantees.",
         "Maintained structured physical and digital compliance filing systems for audit readiness.",
         "Coordinated office procurement, vendor billing verification, and operational expense tracking.",
-      ],
-    },
-    {
-      period: "Academic Track · Tribhuvan University",
-      title: "Master & Bachelor of Business Studies (MBS · BBS)",
-      subtitle: "Finance, Accounting & Organizational Management",
-      bullets: [
-        "Completed Bachelor of Business Studies (BBS) and pursued Master of Business Studies (MBS) at Tribhuvan University.",
-        "Focused coursework in Corporate Finance, Financial Institutions, Accounting Controls, and Risk Management.",
-        "Graduated School Leaving Certificate (SLC) with First Division Distinction (73.13%).",
       ],
     },
   ];

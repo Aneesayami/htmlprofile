@@ -1,64 +1,49 @@
 <!DOCTYPE html>
 <html lang="en" class="dark scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Anish Manandhar — Portfolio</title>
-  <meta
-    name="description"
-    content="Portfolio of Anish Manandhar, Teller Operator at Satkar Saving & Credit Co-operative, Kathmandu. Management graduate pursuing an MBS at Shanker Dev Campus."
-  />
+  <meta name="description"
+    content="Portfolio of Anish Manandhar, Teller Operator at Satkar Saving & Credit Co-operative, Kathmandu. Management graduate pursuing an MBS at Shanker Dev Campus." />
 
   <!-- Google Fonts: Abril Fatface, Cormorant Garamond, Inter, JetBrains Mono & Poppins -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
 
   <!-- Compiled Static CSS -->
   <link rel="stylesheet" href="./css/style.css" />
 </head>
+
 <body class="bg-[#0e0e0e] text-[#f2efe9] font-sans antialiased selection:bg-[#e8b83a] selection:text-black">
   <div class="min-h-screen bg-[#0e0e0e] text-[#f2efe9] flex flex-col lg:flex-row relative">
 
     <!-- 1. Shutter Preloader -->
-    <div
-      id="cinema-preloader"
-      style="clip-path: inset(0 0 0 0); transition: clip-path 1.1s cubic-bezier(.77,0,.18,1);"
-      class="fixed inset-0 z-[100] bg-black grid place-items-center select-none pointer-events-auto"
-    >
-      <b
-        id="preloader-brand"
-        style="font-family: 'Abril Fatface', Georgia, serif; font-weight: 400; font-size: clamp(48px, 8vw, 96px); line-height: 1; background-image: linear-gradient(90deg, #fff 0%, #222 0%); -webkit-background-clip: text; background-clip: text; color: transparent;"
-      >
+    <div id="cinema-preloader" style="clip-path: inset(0 0 0 0); transition: clip-path 1.1s cubic-bezier(.77,0,.18,1);"
+      class="fixed inset-0 z-[100] bg-black grid place-items-center select-none pointer-events-auto">
+      <b id="preloader-brand"
+        style="font-family: 'Abril Fatface', Georgia, serif; font-weight: 400; font-size: clamp(48px, 8vw, 96px); line-height: 1; background-image: linear-gradient(90deg, #fff 0%, #222 0%); -webkit-background-clip: text; background-clip: text; color: transparent;">
         Anish
       </b>
-      <small
-        id="preloader-pct"
-        class="absolute bottom-[6vh] text-[12px] tracking-[0.3em] text-[#8a8a8a] font-mono"
-      >
+      <small id="preloader-pct" class="absolute bottom-[6vh] text-[12px] tracking-[0.3em] text-[#8a8a8a] font-mono">
         0%
       </small>
     </div>
 
     <!-- 2. Precision Dot + Contextual Label Ring Cursor -->
     <div id="studio-cursor" class="hidden lg:block pointer-events-none fixed inset-0 z-[90]">
-      <div
-        id="studio-cursor-ring"
+      <div id="studio-cursor-ring"
         style="transition: width 0.35s cubic-bezier(.77,0,.18,1), height 0.35s cubic-bezier(.77,0,.18,1), margin 0.35s cubic-bezier(.77,0,.18,1), background 0.3s;"
-        class="fixed left-0 top-0 rounded-full border border-[#e8b83a]/40 grid place-items-center w-[38px] h-[38px] -ml-[19px] -mt-[19px] bg-transparent"
-      >
-        <span
-          id="studio-cursor-label"
-          class="hidden text-[9px] tracking-[0.18em] text-[#e8b83a] uppercase font-semibold"
-        ></span>
+        class="fixed left-0 top-0 rounded-full border border-[#e8b83a]/40 grid place-items-center w-[38px] h-[38px] -ml-[19px] -mt-[19px] bg-transparent">
+        <span id="studio-cursor-label"
+          class="hidden text-[9px] tracking-[0.18em] text-[#e8b83a] uppercase font-semibold"></span>
       </div>
-      <div
-        id="studio-cursor-dot"
-        class="fixed left-0 top-0 w-[6px] h-[6px] -ml-[3px] -mt-[3px] rounded-full bg-[#e8b83a]"
-      ></div>
+      <div id="studio-cursor-dot"
+        class="fixed left-0 top-0 w-[6px] h-[6px] -ml-[3px] -mt-[3px] rounded-full bg-[#e8b83a]"></div>
     </div>
 
     <!-- ================================================================ -->
@@ -68,34 +53,25 @@
       <div class="relative min-h-screen w-full bg-[#050507] text-white">
         <div class="cosmic-backdrop"></div>
 
-        <div
-          id="webgl-container"
-          class="fixed inset-0 w-screen h-screen z-[1] cursor-grab active:cursor-grabbing"
-        ></div>
+        <div id="webgl-container" class="fixed inset-0 w-screen h-screen z-[1] cursor-grab active:cursor-grabbing">
+        </div>
 
         <!-- Top-Right Enter Portfolio Button -->
         <div class="fixed top-4 right-4 sm:top-6 sm:right-6 z-20">
-          <button
-            type="button"
-            id="enter-portfolio-btn"
-            data-cur="Enter"
-            class="bg-[#101015]/[0.88] hover:bg-[#e8b83a] hover:text-black backdrop-blur-xl border border-amber-200/30 hover:border-[#e8b83a] text-amber-100 rounded-full px-4 py-2 text-[11px] font-medium tracking-[0.18em] uppercase transition-all duration-300 shadow-2xl flex items-center gap-2 cursor-pointer"
-          >
+          <button type="button" id="enter-portfolio-btn" data-cur="Enter"
+            class="bg-[#101015]/[0.88] hover:bg-[#e8b83a] hover:text-black backdrop-blur-xl border border-amber-200/30 hover:border-[#e8b83a] text-amber-100 rounded-full px-4 py-2 text-[11px] font-medium tracking-[0.18em] uppercase transition-all duration-300 shadow-2xl flex items-center gap-2 cursor-pointer">
             <span>Enter Portfolio</span>
             <span>&rarr;</span>
           </button>
         </div>
 
         <!-- Fixed Editorial UI Layer -->
-        <div
-          id="hero-overlay"
-          class="fixed inset-0 z-10 pointer-events-none flex flex-col justify-between p-4 sm:p-7 md:p-9 transition-opacity duration-[400ms] opacity-100"
-        >
-          <div
-            id="headline-stage-1"
-            class="fixed top-[27%] sm:top-[29%] left-6 sm:left-12 md:left-[8%] max-w-md pointer-events-none will-change-transform"
-          >
-            <h1 class="hero-serif text-3xl sm:text-5xl md:text-[54px] font-normal bg-gradient-to-b from-[#FFFDF9] via-[#FFF4DF] to-[#E8C48E] bg-clip-text text-transparent leading-[1.1] drop-shadow-[0_6px_30px_rgba(0,0,0,0.9)]">
+        <div id="hero-overlay"
+          class="fixed inset-0 z-10 pointer-events-none flex flex-col justify-between p-4 sm:p-7 md:p-9 transition-opacity duration-[400ms] opacity-100">
+          <div id="headline-stage-1"
+            class="fixed top-[27%] sm:top-[29%] left-6 sm:left-12 md:left-[8%] max-w-md pointer-events-none will-change-transform">
+            <h1
+              class="hero-serif text-3xl sm:text-5xl md:text-[54px] font-normal bg-gradient-to-b from-[#FFFDF9] via-[#FFF4DF] to-[#E8C48E] bg-clip-text text-transparent leading-[1.1] drop-shadow-[0_6px_30px_rgba(0,0,0,0.9)]">
               Born from Balance.
             </h1>
             <p class="mt-3.5 text-xs sm:text-sm text-neutral-300/85 font-light leading-relaxed max-w-xs">
@@ -103,37 +79,27 @@
               volumetric Taijitu sphere—continuous, indivisible, and
               self-sustaining.
             </p>
-            <p
-              id="scroll-cue"
-              class="mt-5 text-[11px] sm:text-xs uppercase tracking-[0.24em] text-amber-200/75 font-light transition-opacity duration-500"
-            >
+            <p id="scroll-cue"
+              class="mt-5 text-[11px] sm:text-xs uppercase tracking-[0.24em] text-amber-200/75 font-light transition-opacity duration-500">
               Scroll to unfold the cosmic disc &darr;
             </p>
           </div>
         </div>
 
         <!-- Scrollable Spacer Track -->
-        <main
-          id="scroll-track"
-          aria-label="3D Yin-Yang Scrollytelling Timeline"
-          class="relative w-full h-[220vh] z-[2] pointer-events-none"
-        ></main>
+        <main id="scroll-track" aria-label="3D Yin-Yang Scrollytelling Timeline"
+          class="relative w-full h-[220vh] z-[2] pointer-events-none"></main>
 
         <!-- Bottom-Left Collapsible Glassmorphic Control Drawer & Pill -->
         <div class="fixed bottom-4 left-4 sm:bottom-6 sm:left-6 z-20 flex flex-col items-start gap-2.5">
-          <div
-            id="controls-drawer"
-            class="hidden w-[268px] bg-[#101016]/[0.92] backdrop-blur-2xl border border-white/[0.12] rounded-2xl p-4 shadow-[0_24px_60px_rgba(0,0,0,0.85)] text-xs text-neutral-200 space-y-3.5"
-          >
+          <div id="controls-drawer"
+            class="hidden w-[268px] bg-[#101016]/[0.92] backdrop-blur-2xl border border-white/[0.12] rounded-2xl p-4 shadow-[0_24px_60px_rgba(0,0,0,0.85)] text-xs text-neutral-200 space-y-3.5">
             <div class="flex items-center justify-between border-b border-white/10 pb-2">
               <span class="font-medium text-amber-200/90 tracking-wide uppercase text-[10px]">
                 Cosmic Field Controls
               </span>
-              <button
-                type="button"
-                id="reset-orbit-btn"
-                class="text-[10px] text-neutral-400 hover:text-white underline cursor-pointer"
-              >
+              <button type="button" id="reset-orbit-btn"
+                class="text-[10px] text-neutral-400 hover:text-white underline cursor-pointer">
                 Reset View
               </button>
             </div>
@@ -143,15 +109,7 @@
                 <span class="text-neutral-400">Rotation Speed</span>
                 <span id="val-speed" class="text-amber-200 font-mono">1.0x</span>
               </div>
-              <input
-                id="ctrl-speed"
-                type="range"
-                min="0"
-                max="2.5"
-                step="0.1"
-                value="1.0"
-                class="cosmic-slider"
-              />
+              <input id="ctrl-speed" type="range" min="0" max="2.5" step="0.1" value="1.0" class="cosmic-slider" />
             </div>
 
             <div class="space-y-1">
@@ -159,15 +117,7 @@
                 <span class="text-neutral-400">Disc Tilt Angle</span>
                 <span id="val-tilt" class="text-amber-200 font-mono">68&deg;</span>
               </div>
-              <input
-                id="ctrl-tilt"
-                type="range"
-                min="35"
-                max="82"
-                step="1"
-                value="68"
-                class="cosmic-slider"
-              />
+              <input id="ctrl-tilt" type="range" min="35" max="82" step="1" value="68" class="cosmic-slider" />
             </div>
 
             <div class="space-y-1">
@@ -175,63 +125,38 @@
                 <span class="text-neutral-400">Glow &amp; Density</span>
                 <span id="val-glow" class="text-amber-200 font-mono">100%</span>
               </div>
-              <input
-                id="ctrl-glow"
-                type="range"
-                min="0.45"
-                max="1.45"
-                step="0.05"
-                value="1.0"
-                class="cosmic-slider"
-              />
+              <input id="ctrl-glow" type="range" min="0.45" max="1.45" step="0.05" value="1.0" class="cosmic-slider" />
             </div>
 
             <div class="grid grid-cols-2 gap-2 pt-1">
-              <button
-                type="button"
-                id="ripple-btn"
-                class="bg-amber-200/15 hover:bg-amber-200/25 border border-amber-200/30 text-amber-100 rounded-lg py-1.5 px-2.5 text-[11px] font-medium transition-colors cursor-pointer"
-              >
+              <button type="button" id="ripple-btn"
+                class="bg-amber-200/15 hover:bg-amber-200/25 border border-amber-200/30 text-amber-100 rounded-lg py-1.5 px-2.5 text-[11px] font-medium transition-colors cursor-pointer">
                 Trigger Ripple
               </button>
-              <button
-                type="button"
-                id="toggle-ui-btn"
-                class="bg-white/[0.08] hover:bg-white/[0.15] border border-white/[0.12] text-neutral-200 rounded-lg py-1.5 px-2.5 text-[11px] font-medium transition-colors cursor-pointer"
-              >
+              <button type="button" id="toggle-ui-btn"
+                class="bg-white/[0.08] hover:bg-white/[0.15] border border-white/[0.12] text-neutral-200 rounded-lg py-1.5 px-2.5 text-[11px] font-medium transition-colors cursor-pointer">
                 Overlay: On
               </button>
             </div>
           </div>
 
           <div class="flex items-center gap-2">
-            <div
-              id="hud-pill"
-              class="bg-[#101015]/[0.88] backdrop-blur-xl border border-white/10 rounded-full px-3.5 py-1.5 flex items-center gap-2.5 shadow-2xl text-[11px] text-neutral-300"
-            >
-              <span
-                id="stage-dot"
-                class="w-2 h-2 rounded-full bg-amber-300 shadow-[0_0_8px_#fcd34d]"
-              ></span>
+            <div id="hud-pill"
+              class="bg-[#101015]/[0.88] backdrop-blur-xl border border-white/10 rounded-full px-3.5 py-1.5 flex items-center gap-2.5 shadow-2xl text-[11px] text-neutral-300">
+              <span id="stage-dot" class="w-2 h-2 rounded-full bg-amber-300 shadow-[0_0_8px_#fcd34d]"></span>
               <span id="stage-label" class="font-medium tracking-wide text-white">
                 01 / 3D Sphere
               </span>
               <span class="text-white/15">|</span>
-              <button
-                type="button"
-                id="auto-scroll-btn"
+              <button type="button" id="auto-scroll-btn"
                 class="text-amber-200/90 hover:text-white font-medium transition-colors cursor-pointer flex items-center gap-1"
-                title="Auto-play scroll transition"
-              >
+                title="Auto-play scroll transition">
                 <span id="auto-scroll-icon">&#9654;</span>
                 <span id="auto-scroll-text">Auto</span>
               </button>
               <span class="text-white/15">|</span>
-              <button
-                type="button"
-                id="toggle-drawer-btn"
-                class="text-neutral-300 hover:text-white font-medium transition-colors cursor-pointer flex items-center gap-1"
-              >
+              <button type="button" id="toggle-drawer-btn"
+                class="text-neutral-300 hover:text-white font-medium transition-colors cursor-pointer flex items-center gap-1">
                 <span>Controls</span>
                 <span id="drawer-chevron" class="text-[9px] text-amber-200">&#9650;</span>
               </button>
@@ -249,28 +174,19 @@
       <div class="cinema-grain" aria-hidden="true"></div>
 
       <!-- Atlas Constellation Sky -->
-      <canvas
-        id="constellation-sky"
-        aria-hidden="true"
-        class="fixed inset-0 z-[15] pointer-events-none"
-      ></canvas>
+      <canvas id="constellation-sky" aria-hidden="true" class="fixed inset-0 z-[15] pointer-events-none"></canvas>
 
       <!-- Cursor-Swelling 64-Tick Gold Ruler -->
-      <div
-        id="swelling-gold-ruler"
-        aria-hidden="true"
-        class="hidden lg:flex fixed left-[252px] xl:left-[282px] top-0 bottom-0 w-4 z-[55] flex-col justify-between py-1.5 pointer-events-none"
-      ></div>
+      <div id="swelling-gold-ruler" aria-hidden="true"
+        class="hidden lg:flex fixed left-[252px] xl:left-[282px] top-0 bottom-0 w-4 z-[55] flex-col justify-between py-1.5 pointer-events-none">
+      </div>
 
       <!-- ============================================================ -->
       <!--  FIXED LEFT SIDEBAR (DESKTOP)                                -->
       <!-- ============================================================ -->
-      <aside class="hidden lg:flex fixed left-0 top-0 bottom-0 w-[260px] xl:w-[290px] bg-black z-50 pt-9 pb-7 pl-8 pr-6 flex-col select-none">
-        <button
-          type="button"
-          data-page="home"
-          class="js-nav-link text-left focus:outline-none block"
-        >
+      <aside
+        class="hidden lg:flex fixed left-0 top-0 bottom-0 w-[260px] xl:w-[290px] bg-black z-50 pt-9 pb-7 pl-8 pr-6 flex-col select-none">
+        <button type="button" data-page="home" class="js-nav-link text-left focus:outline-none block">
           <span class="mostudio-shimmer-logo text-[46px] xl:text-[50px] leading-none block">
             Anish
           </span>
@@ -292,10 +208,7 @@
           <button type="button" data-page="contact" class="js-nav-link slot-nav-btn">
             <span data-t="Contact">Contact</span>
           </button>
-          <button
-            type="button"
-            class="js-open-cosmic slot-nav-btn mt-1 opacity-75 hover:opacity-100"
-          >
+          <button type="button" class="js-open-cosmic slot-nav-btn mt-1 opacity-75 hover:opacity-100">
             <span data-t="Cosmic 3D">Cosmic 3D</span>
           </button>
         </nav>
@@ -318,37 +231,25 @@
         <!-- Newsletter + CV -->
         <div class="mt-5 pr-4 space-y-4">
           <div>
-            <label
-              for="sidebar-em"
-              class="block text-[11px] font-semibold tracking-[0.1em] text-[#9a9a9a] uppercase"
-            >
+            <label for="sidebar-em" class="block text-[11px] font-semibold tracking-[0.1em] text-[#9a9a9a] uppercase">
               Subscribe for newsletter
             </label>
-            <p
-              id="sidebar-newsletter-done"
-              class="hidden mt-2.5 text-xs text-[#e8b83a] flex items-center gap-1.5"
-            >
-              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+            <p id="sidebar-newsletter-done" class="hidden mt-2.5 text-xs text-[#e8b83a] flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
               Subscribed
             </p>
             <form id="sidebar-newsletter-form">
-              <input
-                id="sidebar-em"
-                type="email"
-                required
-                placeholder="you@email.com"
-                autocomplete="email"
-                class="block w-full mt-2.5 bg-transparent border-0 border-b border-[#333] text-[#f2efe9] py-2 text-[13px] outline-none focus:border-[#e8b83a] transition-colors placeholder-[#555]"
-              />
+              <input id="sidebar-em" type="email" required placeholder="you@email.com" autocomplete="email"
+                class="block w-full mt-2.5 bg-transparent border-0 border-b border-[#333] text-[#f2efe9] py-2 text-[13px] outline-none focus:border-[#e8b83a] transition-colors placeholder-[#555]" />
             </form>
           </div>
 
-          <div class="pt-1 flex items-center justify-between text-[10px] tracking-[0.18em] uppercase text-[#555] font-mono">
-            <a
-              href="./assets/Anish_Manandhar_Resume.pdf"
-              download
-              class="hover:text-[#e8b83a] transition-colors"
-            >
+          <div
+            class="pt-1 flex items-center justify-between text-[10px] tracking-[0.18em] uppercase text-[#555] font-mono">
+            <a href="./assets/Anish_Manandhar_Resume.pdf" download class="hover:text-[#e8b83a] transition-colors">
               CV · PDF ↓
             </a>
             <span>© 2026</span>
@@ -359,34 +260,41 @@
       <!-- ============================================================ -->
       <!--  MOBILE HEADER                                               -->
       <!-- ============================================================ -->
-      <header class="lg:hidden sticky top-0 z-50 bg-black/95 backdrop-blur-md border-b border-[#1d1d1d] px-6 py-4 flex items-center justify-between">
-        <button
-          type="button"
-          data-page="home"
-          class="js-nav-link focus:outline-none"
-        >
+      <header
+        class="lg:hidden sticky top-0 z-50 bg-black/95 backdrop-blur-md border-b border-[#1d1d1d] px-6 py-4 flex items-center justify-between">
+        <button type="button" data-page="home" class="js-nav-link focus:outline-none">
           <span class="mostudio-shimmer-logo text-3xl leading-none">Anish</span>
         </button>
-        <button
-          type="button"
-          id="mobile-menu-toggle"
-          aria-label="Toggle navigation"
-          class="text-white hover:text-[#e8b83a] p-1"
-        >
-          <svg id="mobile-menu-icon-open" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
-          <svg id="mobile-menu-icon-close" class="hidden w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        <button type="button" id="mobile-menu-toggle" aria-label="Toggle navigation"
+          class="text-white hover:text-[#e8b83a] p-1">
+          <svg id="mobile-menu-icon-open" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="12" y2="12" />
+            <line x1="4" x2="20" y1="6" y2="6" />
+            <line x1="4" x2="20" y1="18" y2="18" />
+          </svg>
+          <svg id="mobile-menu-icon-close" class="hidden w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
         </button>
 
-        <div
-          id="mobile-menu-dropdown"
-          class="hidden absolute top-full left-0 right-0 bg-black border-b border-[#222] px-6 py-5 space-y-3 shadow-2xl"
-        >
-          <button type="button" data-page="home" class="js-nav-link js-mobile-nav-link block w-full text-left text-xs font-semibold uppercase tracking-[0.18em] py-2 text-[#e8b83a]">Home</button>
-          <button type="button" data-page="gallery" class="js-nav-link js-mobile-nav-link block w-full text-left text-xs font-semibold uppercase tracking-[0.18em] py-2 text-[#cccccc]">Gallery</button>
-          <button type="button" data-page="about" class="js-nav-link js-mobile-nav-link block w-full text-left text-xs font-semibold uppercase tracking-[0.18em] py-2 text-[#cccccc]">About</button>
-          <button type="button" data-page="experience" class="js-nav-link js-mobile-nav-link block w-full text-left text-xs font-semibold uppercase tracking-[0.18em] py-2 text-[#cccccc]">Experience</button>
-          <button type="button" data-page="contact" class="js-nav-link js-mobile-nav-link block w-full text-left text-xs font-semibold uppercase tracking-[0.18em] py-2 text-[#cccccc]">Contact</button>
-          <button type="button" class="js-open-cosmic block w-full text-left text-xs font-semibold uppercase tracking-[0.18em] py-2 text-amber-200/80 hover:text-[#e8b83a]">Cosmic 3D</button>
+        <div id="mobile-menu-dropdown"
+          class="hidden absolute top-full left-0 right-0 bg-black border-b border-[#222] px-6 py-5 space-y-3 shadow-2xl">
+          <button type="button" data-page="home"
+            class="js-nav-link js-mobile-nav-link block w-full text-left text-xs font-semibold uppercase tracking-[0.18em] py-2 text-[#e8b83a]">Home</button>
+          <button type="button" data-page="gallery"
+            class="js-nav-link js-mobile-nav-link block w-full text-left text-xs font-semibold uppercase tracking-[0.18em] py-2 text-[#cccccc]">Gallery</button>
+          <button type="button" data-page="about"
+            class="js-nav-link js-mobile-nav-link block w-full text-left text-xs font-semibold uppercase tracking-[0.18em] py-2 text-[#cccccc]">About</button>
+          <button type="button" data-page="experience"
+            class="js-nav-link js-mobile-nav-link block w-full text-left text-xs font-semibold uppercase tracking-[0.18em] py-2 text-[#cccccc]">Experience</button>
+          <button type="button" data-page="contact"
+            class="js-nav-link js-mobile-nav-link block w-full text-left text-xs font-semibold uppercase tracking-[0.18em] py-2 text-[#cccccc]">Contact</button>
+          <button type="button"
+            class="js-open-cosmic block w-full text-left text-xs font-semibold uppercase tracking-[0.18em] py-2 text-amber-200/80 hover:text-[#e8b83a]">Cosmic
+            3D</button>
         </div>
       </header>
 
@@ -400,75 +308,70 @@
         <!-- ========================================================== -->
         <div data-page-panel="home" class="atlas-sans w-full bg-[#0e0e0e] text-[#f2efe9]">
           <!-- Top Scroll Progress Ruler -->
-          <div class="fixed top-0 left-0 lg:left-[260px] xl:left-[290px] right-0 h-[2px] bg-white/5 z-[70] pointer-events-none">
-            <div
-              id="home-scroll-progress"
-              class="h-full bg-[#e8b83a] w-0 transition-[width] duration-75 ease-out shadow-[0_0_10px_#e8b83a]"
-            ></div>
+          <div
+            class="fixed top-0 left-0 lg:left-[260px] xl:left-[290px] right-0 h-[2px] bg-white/5 z-[70] pointer-events-none">
+            <div id="home-scroll-progress"
+              class="h-full bg-[#e8b83a] w-0 transition-[width] duration-75 ease-out shadow-[0_0_10px_#e8b83a]"></div>
           </div>
 
           <!-- Toast Notification Banner -->
-          <div
-            id="home-toast"
-            class="fixed bottom-6 right-6 z-[96] translate-y-24 opacity-0 transition-all duration-300 pointer-events-none bg-[#141414] border border-[#e8b83a] px-5 py-3 rounded-lg shadow-2xl flex items-center gap-3 text-xs tracking-wider"
-          >
+          <div id="home-toast"
+            class="fixed bottom-6 right-6 z-[96] translate-y-24 opacity-0 transition-all duration-300 pointer-events-none bg-[#141414] border border-[#e8b83a] px-5 py-3 rounded-lg shadow-2xl flex items-center gap-3 text-xs tracking-wider">
             <span class="w-2 h-2 rounded-full bg-[#e8b83a]"></span>
             <span class="text-[#f2efe9] font-medium">Downloading CV dossier...</span>
           </div>
 
           <!-- SECTION 1: HERO — DIGITAL & CORPORATE INSURANCE -->
-          <section
-            id="overview"
-            class="relative min-h-[92vh] flex items-center px-6 sm:px-12 xl:px-20 py-16 lg:py-24 border-b border-white/[0.05] overflow-hidden"
-          >
+          <section id="overview"
+            class="relative min-h-[92vh] flex items-center px-6 sm:px-12 xl:px-20 py-16 lg:py-24 border-b border-white/[0.05] overflow-hidden">
             <div
               class="pointer-events-none absolute -top-24 right-10 w-[420px] h-[420px] rounded-full bg-[#e8b83a]/[0.05] blur-[120px]"
-              aria-hidden="true"
-            ></div>
+              aria-hidden="true"></div>
 
             <div class="max-w-6xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
               <!-- Left Editorial Copy -->
               <div class="lg:col-span-7 space-y-6">
-                <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-white/[0.03] border border-white/[0.08]">
+                <div
+                  class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-white/[0.03] border border-white/[0.08]">
                   <span class="w-2 h-2 rounded-full bg-[#e8b83a] animate-pulse"></span>
                   <span class="atlas-mono text-[10px] sm:text-[11px] tracking-[0.22em] text-[#c7c2b8] uppercase">
                     Kuleshwor-14, Kathmandu · Digital &amp; Corporate Underwriting
                   </span>
                 </div>
 
-                <h1 class="atlas-display text-5xl sm:text-6xl xl:text-[74px] leading-[1.03] font-normal text-[#f2efe9] tracking-tight">
+                <h1
+                  class="atlas-display text-5xl sm:text-6xl xl:text-[74px] leading-[1.03] font-normal text-[#f2efe9] tracking-tight">
                   Anish <span class="italic text-[#e8b83a]">Manandhar</span>
                 </h1>
 
                 <div class="relative pl-5 border-l-2 border-[#e8b83a] max-w-xl">
                   <p class="text-base sm:text-[17px] leading-[1.85] text-[#b8b5ae] font-light">
-                    Insurance operations, digital product execution, and financial
-                    administration at the intersection of
-                    <span class="text-white font-normal">insurance, technology, and service</span>.
+                    Focused on insurance operations, digital product execution, and financial administration at the
+                    intersection
+                    <span class="text-white font-normal">of technology and customer service.</span>.
                   </p>
                 </div>
 
                 <p class="text-[13.5px] leading-[1.85] text-[#85827c] max-w-xl">
                   Currently driving Digital &amp; Corporate Underwriting initiatives at
                   <strong class="text-[#d6d2c9] font-medium">IME Life Insurance Company Limited</strong>,
-                  building on over five years of front-line banking, co-operative teller operations, trade finance, and corporate administration.
+                  building on over five years of front-line banking, co-operative teller operations, trade finance, and
+                  corporate administration.
                 </p>
 
                 <div class="pt-3 flex flex-wrap items-center gap-4">
-                  <button
-                    type="button"
-                    id="home-download-cv-btn"
-                    data-cur="CV"
-                    class="inline-flex items-center gap-2.5 px-6 py-3.5 border border-[#e8b83a]/60 text-[#e8b83a] hover:bg-[#e8b83a] hover:text-black text-xs font-semibold uppercase tracking-[0.2em] rounded-lg transition-all duration-300"
-                  >
+                  <button type="button" id="home-download-cv-btn" data-cur="CV"
+                    class="inline-flex items-center gap-2.5 px-6 py-3.5 border border-[#e8b83a]/60 text-[#e8b83a] hover:bg-[#e8b83a] hover:text-black text-xs font-semibold uppercase tracking-[0.2em] rounded-lg transition-all duration-300">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3" />
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3" />
                     </svg>
                     <span>Download CV</span>
                   </button>
                 </div>
 
-                <div class="pt-8 hidden sm:flex items-center gap-3 text-[10px] atlas-mono uppercase tracking-[0.25em] text-[#666]">
+                <div
+                  class="pt-8 hidden sm:flex items-center gap-3 text-[10px] atlas-mono uppercase tracking-[0.25em] text-[#666]">
                   <span class="w-8 h-[1px] bg-[#333]"></span>
                   <span>Scroll down to explore vertical dossier</span>
                 </div>
@@ -476,13 +379,15 @@
 
               <!-- Right Viewfinder Editorial Portrait Card -->
               <div class="lg:col-span-5">
-                <div class="relative mx-auto max-w-[400px] bg-[#121212] border border-white/10 p-4 rounded-xl shadow-[0_25px_70px_rgba(0,0,0,0.8)]">
+                <div
+                  class="relative mx-auto max-w-[400px] bg-[#121212] border border-white/10 p-4 rounded-xl shadow-[0_25px_70px_rgba(0,0,0,0.8)]">
                   <span class="absolute top-2.5 left-2.5 w-4 h-4 border-t border-l border-[#e8b83a] z-20"></span>
                   <span class="absolute top-2.5 right-2.5 w-4 h-4 border-t border-r border-[#e8b83a] z-20"></span>
                   <span class="absolute bottom-2.5 left-2.5 w-4 h-4 border-b border-l border-[#e8b83a] z-20"></span>
                   <span class="absolute bottom-2.5 right-2.5 w-4 h-4 border-b border-r border-[#e8b83a] z-20"></span>
 
-                  <div class="flex items-center justify-between px-2 py-1.5 text-[10px] atlas-mono tracking-[0.18em] text-white/75">
+                  <div
+                    class="flex items-center justify-between px-2 py-1.5 text-[10px] atlas-mono tracking-[0.18em] text-white/75">
                     <span class="inline-flex items-center gap-1.5">
                       <i class="w-2 h-2 rounded-full bg-[#ff4538] animate-rec inline-block"></i>
                       REC · ACTIVE
@@ -490,13 +395,10 @@
                     <span class="text-[#e8b83a]">ORION // ATLAS</span>
                   </div>
 
-                  <div class="relative aspect-[4/5] w-full overflow-hidden rounded-lg bg-gradient-to-b from-[#1e1910] via-[#111015] to-[#08080a] border border-white/[0.06]">
-                    <svg
-                      viewBox="0 0 400 500"
-                      class="w-full h-full object-cover"
-                      role="img"
-                      aria-label="Anish Manandhar Editorial Portrait Illustration with Orion Constellation"
-                    >
+                  <div
+                    class="relative aspect-[4/5] w-full overflow-hidden rounded-lg bg-gradient-to-b from-[#1e1910] via-[#111015] to-[#08080a] border border-white/[0.06]">
+                    <svg viewBox="0 0 400 500" class="w-full h-full object-cover" role="img"
+                      aria-label="Anish Manandhar Editorial Portrait Illustration with Orion Constellation">
                       <defs>
                         <radialGradient id="portraitAura" cx="50%" cy="38%" r="55%">
                           <stop offset="0%" stop-color="#e8b83a" stop-opacity="0.28" />
@@ -511,7 +413,8 @@
 
                       <rect width="400" height="500" fill="url(#portraitAura)" />
 
-                      <circle cx="200" cy="215" r="145" fill="none" stroke="#e8b83a" stroke-opacity="0.14" stroke-dasharray="3 6" />
+                      <circle cx="200" cy="215" r="145" fill="none" stroke="#e8b83a" stroke-opacity="0.14"
+                        stroke-dasharray="3 6" />
                       <circle cx="200" cy="215" r="185" fill="none" stroke="#ffffff" stroke-opacity="0.06" />
 
                       <g stroke="#e8b83a" stroke-opacity="0.48" stroke-width="1">
@@ -533,37 +436,28 @@
                         <circle cx="288" cy="335" r="2.5" />
                       </g>
 
-                      <path
-                        d="M75 500 C82 390, 128 355, 168 345 L200 398 L232 345 C272 355, 318 390, 325 500 Z"
-                        fill="url(#suitGrad)"
-                        stroke="#e8b83a"
-                        stroke-opacity="0.28"
-                        stroke-width="1.2"
-                      />
+                      <path d="M75 500 C82 390, 128 355, 168 345 L200 398 L232 345 C272 355, 318 390, 325 500 Z"
+                        fill="url(#suitGrad)" stroke="#e8b83a" stroke-opacity="0.28" stroke-width="1.2" />
                       <polygon points="175,345 200,395 225,345 200,356" fill="#f2efe9" fill-opacity="0.88" />
                       <polygon points="195,358 205,358 208,425 200,436 192,425" fill="#e8b83a" fill-opacity="0.85" />
-                      <ellipse cx="200" cy="252" rx="46" ry="58" fill="#1e1c1a" stroke="#e8b83a" stroke-opacity="0.3" stroke-width="1" />
+                      <ellipse cx="200" cy="252" rx="46" ry="58" fill="#1e1c1a" stroke="#e8b83a" stroke-opacity="0.3"
+                        stroke-width="1" />
                       <path
                         d="M154 242 C152 192, 176 176, 204 176 C234 176, 248 196, 246 240 C240 214, 224 204, 200 204 C176 204, 160 216, 154 242 Z"
-                        fill="#121110"
-                      />
+                        fill="#121110" />
 
-                      <text
-                        x="200"
-                        y="474"
-                        text-anchor="middle"
-                        fill="#e8b83a"
-                        font-family="JetBrains Mono, monospace"
-                        font-size="10"
-                        letter-spacing="3"
-                      >
+                      <text x="200" y="474" text-anchor="middle" fill="#e8b83a" font-family="JetBrains Mono, monospace"
+                        font-size="10" letter-spacing="3">
                         ANISH MANANDHAR · KTM
                       </text>
                     </svg>
-                    <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                    <div
+                      class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent">
+                    </div>
                   </div>
 
-                  <div class="mt-3 px-2 flex items-center justify-between text-[10px] atlas-mono tracking-[0.16em] text-[#888]">
+                  <div
+                    class="mt-3 px-2 flex items-center justify-between text-[10px] atlas-mono tracking-[0.16em] text-[#888]">
                     <span>f/1.8 · IME LIFE · UNDERWRITING</span>
                     <span class="text-[#e8b83a]">27.69° N</span>
                   </div>
@@ -573,22 +467,20 @@
           </section>
 
           <!-- SECTION 2: CORE FOCUS — WHAT I WORK ON -->
-          <section
-            id="focus"
-            class="px-6 sm:px-12 xl:px-20 py-24 border-b border-white/[0.05] relative"
-          >
+          <section id="focus" class="px-6 sm:px-12 xl:px-20 py-24 border-b border-white/[0.05] relative">
             <div class="max-w-6xl mx-auto">
               <div class="reveal-up flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
                 <div>
                   <p class="atlas-mono text-[11px] uppercase tracking-[0.28em] text-[#e8b83a]">
-                    02 · Core Focus
+                    01 · Core Focus
                   </p>
                   <h2 class="atlas-display text-4xl sm:text-5xl text-white mt-2 font-normal">
                     What I Work On
                   </h2>
                 </div>
                 <p class="text-sm text-[#8a8780] max-w-md leading-relaxed">
-                  Bridging day-to-day underwriting accuracy with modern digital insurance delivery, payment gateways, and structured financial workflows.
+                  Contributing to the modernization of insurance services through process optimization, system development, 
+                  and digital innovation.
                 </p>
               </div>
 
@@ -596,76 +488,116 @@
                 <article class="reveal-up atlas-spotlight-card rounded-xl p-8 group">
                   <div class="flex items-center justify-between">
                     <span class="atlas-mono text-xs tracking-[0.25em] text-[#e8b83a]">01</span>
-                    <span class="atlas-mono text-[10px] uppercase tracking-[0.2em] text-[#666] group-hover:text-[#e8b83a] transition-colors">
+                    <span
+                      class="atlas-mono text-[10px] uppercase tracking-[0.2em] text-[#666] group-hover:text-[#e8b83a] transition-colors">
                       IME Life · Digital
                     </span>
                   </div>
-                  <h3 class="atlas-display text-2xl sm:text-[28px] text-white mt-4 group-hover:text-[#e8b83a] transition-colors">
+                  <h3
+                    class="atlas-display text-2xl sm:text-[28px] text-white mt-4 group-hover:text-[#e8b83a] transition-colors">
                     Digital Insurance Operations
                   </h3>
                   <p class="mt-3 text-sm leading-[1.85] text-[#9b9890]">
-                    Online policy issuance, renewals, revivals, and digital customer service workflows designed for faster turnaround and seamless policyholder experience.
+                    Supporting the digital processing of policy issuance, premium renewals, and policy revivals through online platforms, 
+                    while improving workflow efficiency, processing accuracy, and service accessibility.
                   </p>
                   <div class="mt-6 pt-4 border-t border-white/[0.06] flex flex-wrap gap-2">
-                    <span class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Online Issuance</span>
-                    <span class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Renewals &amp; Revivals</span>
+                    <span
+                      class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Online
+                      Issuance</span>
+                    <span
+                      class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Online
+                      Renewals</span>
+                      <span
+                      <span
+                      class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Online
+                      Revivals</span>
+                      <span
+                      class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">e-loan</span>
                   </div>
                 </article>
 
                 <article class="reveal-up atlas-spotlight-card rounded-xl p-8 group" style="transition-delay: 80ms;">
                   <div class="flex items-center justify-between">
                     <span class="atlas-mono text-xs tracking-[0.25em] text-[#e8b83a]">02</span>
-                    <span class="atlas-mono text-[10px] uppercase tracking-[0.2em] text-[#666] group-hover:text-[#e8b83a] transition-colors">
+                    <span
+                      class="atlas-mono text-[10px] uppercase tracking-[0.2em] text-[#666] group-hover:text-[#e8b83a] transition-colors">
                       Underwriting
                     </span>
                   </div>
-                  <h3 class="atlas-display text-2xl sm:text-[28px] text-white mt-4 group-hover:text-[#e8b83a] transition-colors">
+                  <h3
+                    class="atlas-display text-2xl sm:text-[28px] text-white mt-4 group-hover:text-[#e8b83a] transition-colors">
                     Corporate &amp; Group Underwriting
                   </h3>
                   <p class="mt-3 text-sm leading-[1.85] text-[#9b9890]">
-                    Group policy processing, structured premium calculation, endorsement management, and end-to-end corporate policy administration.
+                    Group policy processing, structured premium calculation, endorsement management, and end-to-end
+                    corporate policy administration.
                   </p>
                   <div class="mt-6 pt-4 border-t border-white/[0.06] flex flex-wrap gap-2">
-                    <span class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Group Policies</span>
-                    <span class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Premium Calculation</span>
+                    <span
+                      class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Group
+                      Policies</span>
+                      <span
+                      class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Individual
+                      Policies</span>
+                    <span
+                      class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Premium
+                      Calculation</span>
                   </div>
                 </article>
 
                 <article class="reveal-up atlas-spotlight-card rounded-xl p-8 group" style="transition-delay: 160ms;">
                   <div class="flex items-center justify-between">
                     <span class="atlas-mono text-xs tracking-[0.25em] text-[#e8b83a]">03</span>
-                    <span class="atlas-mono text-[10px] uppercase tracking-[0.2em] text-[#666] group-hover:text-[#e8b83a] transition-colors">
+                    <span
+                      class="atlas-mono text-[10px] uppercase tracking-[0.2em] text-[#666] group-hover:text-[#e8b83a] transition-colors">
                       FinTech &amp; Systems
                     </span>
                   </div>
-                  <h3 class="atlas-display text-2xl sm:text-[28px] text-white mt-4 group-hover:text-[#e8b83a] transition-colors">
+                  <h3
+                    class="atlas-display text-2xl sm:text-[28px] text-white mt-4 group-hover:text-[#e8b83a] transition-colors">
                     Payments &amp; System Enhancement
                   </h3>
                   <p class="mt-3 text-sm leading-[1.85] text-[#9b9890]">
-                    Payment gateway integration, digital payment reconciliation, transaction monitoring, and coordinating system upgrades with IT teams and external vendors.
+                    Managing digital payment integrations, transaction monitoring, and reconciliation while
+                     collaborating with IT teams and external vendors to resolve system issues, implement enhancements, and improve operational reliability.
                   </p>
                   <div class="mt-6 pt-4 border-t border-white/[0.06] flex flex-wrap gap-2">
-                    <span class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Gateway Integration</span>
-                    <span class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Workflow Automation</span>
+                    <span
+                      class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Payment Gateway
+                      Integration</span>
+                    <span
+                      class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Workflow
+                      Automation</span>
                   </div>
                 </article>
 
                 <article class="reveal-up atlas-spotlight-card rounded-xl p-8 group" style="transition-delay: 240ms;">
                   <div class="flex items-center justify-between">
                     <span class="atlas-mono text-xs tracking-[0.25em] text-[#e8b83a]">04</span>
-                    <span class="atlas-mono text-[10px] uppercase tracking-[0.2em] text-[#666] group-hover:text-[#e8b83a] transition-colors">
+                    <span
+                      class="atlas-mono text-[10px] uppercase tracking-[0.2em] text-[#666] group-hover:text-[#e8b83a] transition-colors">
                       Banking &amp; Admin
                     </span>
                   </div>
-                  <h3 class="atlas-display text-2xl sm:text-[28px] text-white mt-4 group-hover:text-[#e8b83a] transition-colors">
+                  <h3
+                    class="atlas-display text-2xl sm:text-[28px] text-white mt-4 group-hover:text-[#e8b83a] transition-colors">
                     Financial &amp; Administrative Precision
                   </h3>
                   <p class="mt-3 text-sm leading-[1.85] text-[#9b9890]">
-                    Front-counter cash balancing, centralized trade finance documentation, structured office filing systems, procurement, and expense reconciliation.
+                    Maintaining accuracy and accountability in financial transactions, cash balancing, trade finance documentation, 
+                    office administration, procurement, and expense reconciliation, with an emphasis on proper documentation and reliable record management.
                   </p>
                   <div class="mt-6 pt-4 border-t border-white/[0.06] flex flex-wrap gap-2">
-                    <span class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Day-End Balancing</span>
-                    <span class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Trade Finance</span>
+                    <span
+                      class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Day-End
+                      Balancing</span>
+                    <span
+                      class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Trade
+                      Finance</span>
+                      <span
+                      class="text-[10px] atlas-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/[0.03] text-[#aaa]">Record Keeping 
+                      & Management</span>
                   </div>
                 </article>
               </div>
@@ -673,37 +605,31 @@
           </section>
 
           <!-- SECTION 3: CAREER & MILESTONE VERTICAL TIMELINE -->
-          <section
-            id="timeline"
-            class="px-6 sm:px-12 xl:px-20 py-24 border-b border-white/[0.05] bg-[#0b0b0b]/70"
-          >
+          <section id="timeline" class="px-6 sm:px-12 xl:px-20 py-24 border-b border-white/[0.05] bg-[#0b0b0b]/70">
             <div class="max-w-6xl mx-auto">
               <div class="reveal-up flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
                 <div>
                   <p class="atlas-mono text-[11px] uppercase tracking-[0.28em] text-[#e8b83a]">
-                    03 · Career &amp; Academic Track
+                    02 · Career &amp; Academic Track
                   </p>
                   <h2 class="atlas-display text-4xl sm:text-5xl text-white mt-2 font-normal">
                     Career &amp; Milestone Scroll
                   </h2>
                 </div>
-                <p class="text-xs atlas-mono uppercase tracking-[0.18em] text-[#777]">
-                  Click any role to inspect full responsibilities
-                </p>
               </div>
 
               <div class="reveal-up grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
                 <div class="bg-[#121212] border border-white/[0.06] rounded-xl p-5">
-                  <p class="atlas-display text-3xl sm:text-4xl text-[#e8b83a]">2y 3m+</p>
-                  <p class="text-[10px] atlas-mono uppercase tracking-[0.2em] text-[#888] mt-1">IME Life Insurance</p>
+                  <p class="atlas-display text-3xl sm:text-4xl text-[#e8b83a]">2y 3m +</p>
+                  <p class="text-[10px] atlas-mono uppercase tracking-[0.2em] text-[#888] mt-1">IME Life Insurance Company Limited</p>
                 </div>
                 <div class="bg-[#121212] border border-white/[0.06] rounded-xl p-5">
                   <p class="atlas-display text-3xl sm:text-4xl text-white">2y 7m</p>
-                  <p class="text-[10px] atlas-mono uppercase tracking-[0.2em] text-[#888] mt-1">Satkar Co-operative</p>
+                  <p class="text-[10px] atlas-mono uppercase tracking-[0.2em] text-[#888] mt-1">Satkar saving and Credit Co-operative Limited</p>
                 </div>
                 <div class="bg-[#121212] border border-white/[0.06] rounded-xl p-5">
-                  <p class="atlas-display text-3xl sm:text-4xl text-white">BBS · MBS</p>
-                  <p class="text-[10px] atlas-mono uppercase tracking-[0.2em] text-[#888] mt-1">Tribhuvan University</p>
+                  <p class="atlas-display text-3xl sm:text-4xl text-white">11 m</p>
+                  <p class="text-[10px] atlas-mono uppercase tracking-[0.2em] text-[#888] mt-1">Tech One Global Nepal private Limited</p>
                 </div>
                 <div class="bg-[#121212] border border-white/[0.06] rounded-xl p-5">
                   <p class="atlas-display text-3xl sm:text-4xl text-white">73.13%</p>
@@ -712,118 +638,115 @@
               </div>
 
               <div class="relative pl-7 sm:pl-10 border-l border-[#e8b83a]/30 space-y-8">
-                <div
-                  role="button"
-                  tabindex="0"
-                  data-home-role="0"
-                  data-cur="Inspect"
-                  class="reveal-up atlas-spotlight-card rounded-xl p-6 sm:p-8 cursor-pointer group relative"
-                >
-                  <span class="absolute -left-[35px] sm:-left-[47px] top-8 w-3.5 h-3.5 rounded-full bg-[#e8b83a] ring-4 ring-[#0e0e0e] shadow-[0_0_15px_#e8b83a]"></span>
+                <div role="button" tabindex="0" data-home-role="0" data-cur="Inspect"
+                  class="reveal-up atlas-spotlight-card rounded-xl p-6 sm:p-8 cursor-pointer group relative">
+                  <span
+                    class="absolute -left-[35px] sm:-left-[47px] top-8 w-3.5 h-3.5 rounded-full bg-[#e8b83a] ring-4 ring-[#0e0e0e] shadow-[0_0_15px_#e8b83a]"></span>
                   <div class="flex flex-wrap items-center justify-between gap-2">
                     <span class="atlas-mono text-[11px] uppercase tracking-[0.22em] text-[#e8b83a]">
-                      Sep 2024 — Present · 2 yrs 3 mths
+                      Sep 2024 — Present · 2 yrs 3 mths +
                     </span>
-                    <span class="text-[11px] atlas-mono text-[#777]">Lainchour, Kathmandu</span>
+                    <span class="text-[11px] atlas-mono text-[#777]">Lainchour, Kathmandu, Nepal</span>
                   </div>
-                  <h3 class="atlas-display text-2xl sm:text-3xl text-white mt-2 group-hover:text-[#e8b83a] transition-colors">
+                  <h3
+                    class="atlas-display text-2xl sm:text-3xl text-white mt-2 group-hover:text-[#e8b83a] transition-colors">
                     IME Life Insurance Company Limited
                   </h3>
                   <p class="text-sm font-medium text-[#ccc] mt-1">
                     Digital Insurance Operations &amp; Corporate Underwriting Management
                   </p>
                   <p class="text-xs text-[#888] mt-3 leading-relaxed">
-                    Managing online policy issuance, renewals, revivals, corporate group underwriting, payment gateway integrations, and system enhancements.
+                    Managing online policy issuance, renewals, revivals, corporate group underwriting, payment gateway
+                    integrations, and system enhancements.
                   </p>
-                  <div class="mt-4 inline-flex items-center gap-2 text-[11px] atlas-mono uppercase tracking-[0.2em] text-[#e8b83a]">
+                  <div
+                    class="mt-4 inline-flex items-center gap-2 text-[11px] atlas-mono uppercase tracking-[0.2em] text-[#e8b83a]">
                     <span>Inspect Role Details</span>
                     <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
                   </div>
                 </div>
 
-                <div
-                  role="button"
-                  tabindex="0"
-                  data-home-role="1"
-                  data-cur="Inspect"
-                  class="reveal-up atlas-spotlight-card rounded-xl p-6 sm:p-8 cursor-pointer group relative"
-                >
-                  <span class="absolute -left-[35px] sm:-left-[47px] top-8 w-3.5 h-3.5 rounded-full bg-[#1f1f1f] border-2 border-[#e8b83a] ring-4 ring-[#0e0e0e]"></span>
+                <div role="button" tabindex="0" data-home-role="1" data-cur="Inspect"
+                  class="reveal-up atlas-spotlight-card rounded-xl p-6 sm:p-8 cursor-pointer group relative">
+                  <span
+                    class="absolute -left-[35px] sm:-left-[47px] top-8 w-3.5 h-3.5 rounded-full bg-[#1f1f1f] border-2 border-[#e8b83a] ring-4 ring-[#0e0e0e]"></span>
                   <div class="flex flex-wrap items-center justify-between gap-2">
                     <span class="atlas-mono text-[11px] uppercase tracking-[0.22em] text-[#e8b83a]">
-                      Feb 2022 — Aug 2024 · 2 yrs 7 mths
+                      Nov 2023 — June 2023 · 2 yrs 7 mths
                     </span>
-                    <span class="text-[11px] atlas-mono text-[#777]">Kathmandu, Nepal</span>
+                    <span class="text-[11px] atlas-mono text-[#777]">Samakhusi, Kathmandu, Nepal</span>
                   </div>
-                  <h3 class="atlas-display text-2xl sm:text-3xl text-white mt-2 group-hover:text-[#e8b83a] transition-colors">
+                  <h3
+                    class="atlas-display text-2xl sm:text-3xl text-white mt-2 group-hover:text-[#e8b83a] transition-colors">
                     Satkar Saving &amp; Credit Co-operative Ltd.
                   </h3>
                   <p class="text-sm font-medium text-[#ccc] mt-1">
                     Front-Line Teller Operations &amp; Member Account Services
                   </p>
                   <p class="text-xs text-[#888] mt-3 leading-relaxed">
-                    Executed daily cash receipts and disbursements, end-of-day vault balancing, member account onboarding, and savings ledger verification.
+                    Executed daily cash receipts and disbursements, end-of-day vault balancing, member account
+                    onboarding, and savings ledger verification.
                   </p>
-                  <div class="mt-4 inline-flex items-center gap-2 text-[11px] atlas-mono uppercase tracking-[0.2em] text-[#e8b83a]">
+                  <div
+                    class="mt-4 inline-flex items-center gap-2 text-[11px] atlas-mono uppercase tracking-[0.2em] text-[#e8b83a]">
                     <span>Inspect Role Details</span>
                     <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
                   </div>
                 </div>
 
-                <div
-                  role="button"
-                  tabindex="0"
-                  data-home-role="2"
-                  data-cur="Inspect"
-                  class="reveal-up atlas-spotlight-card rounded-xl p-6 sm:p-8 cursor-pointer group relative"
-                >
-                  <span class="absolute -left-[35px] sm:-left-[47px] top-8 w-3.5 h-3.5 rounded-full bg-[#1f1f1f] border-2 border-[#e8b83a]/70 ring-4 ring-[#0e0e0e]"></span>
+                <div role="button" tabindex="0" data-home-role="2" data-cur="Inspect"
+                  class="reveal-up atlas-spotlight-card rounded-xl p-6 sm:p-8 cursor-pointer group relative">
+                  <span
+                    class="absolute -left-[35px] sm:-left-[47px] top-8 w-3.5 h-3.5 rounded-full bg-[#1f1f1f] border-2 border-[#e8b83a]/70 ring-4 ring-[#0e0e0e]"></span>
                   <div class="flex flex-wrap items-center justify-between gap-2">
                     <span class="atlas-mono text-[11px] uppercase tracking-[0.22em] text-[#e8b83a]">
-                      2020 — 2022 · Banking &amp; Trade Finance
+                      March 2016 — Feb 2017 · Technology and Digital Transformation
                     </span>
-                    <span class="text-[11px] atlas-mono text-[#777]">Kathmandu, Nepal</span>
+                    <span class="text-[11px] atlas-mono text-[#777]">Banshidhar Marg, Kathmandu, Nepal</span>
                   </div>
-                  <h3 class="atlas-display text-2xl sm:text-3xl text-white mt-2 group-hover:text-[#e8b83a] transition-colors">
+                  <h3
+                    class="atlas-display text-2xl sm:text-3xl text-white mt-2 group-hover:text-[#e8b83a] transition-colors">
+                    Tech One Global Nepal Pvt Limited
+                  </h3>
+                  <p class="text-sm font-medium text-[#ccc] mt-1">
+                    Administrative Operations & Customer Support
+                  </p>
+                  <p class="text-xs text-[#888] mt-3 leading-relaxed">
+                   Handled customer inquiries, maintained office filing and document management systems, coordinated office supply 
+                   procurement, and identified cost-effective suppliers to support administrative efficiency.
+                  </p>
+                  <div
+                    class="mt-4 inline-flex items-center gap-2 text-[11px] atlas-mono uppercase tracking-[0.2em] text-[#e8b83a]">
+                    <span>Inspect Role Details</span>
+                    <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
+                  </div>
+                </div>
+
+                <div role="button" tabindex="0" data-home-role="3" data-cur="Inspect"
+                  class="reveal-up atlas-spotlight-card rounded-xl p-6 sm:p-8 cursor-pointer group relative">
+                  <span
+                    class="absolute -left-[35px] sm:-left-[47px] top-8 w-3.5 h-3.5 rounded-full bg-[#1f1f1f] border-2 border-white/40 ring-4 ring-[#0e0e0e]"></span>
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="atlas-mono text-[11px] uppercase tracking-[0.22em] text-[#e8b83a]">
+                      March 2016 — Feb 2017 · Banking &amp; Trade Finance
+                    </span>
+
+                    <span class="text-[11px] atlas-mono text-[#777]">Bagbazar, Kathmandu, Nepal</span>
+                  </div>
+                  <h3
+                    class="atlas-display text-2xl sm:text-3xl text-white mt-2 group-hover:text-[#e8b83a] transition-colors">
                     Commercial Banking &amp; Corporate Administration
                   </h3>
                   <p class="text-sm font-medium text-[#ccc] mt-1">
                     Centralized Trade Finance &amp; Financial Administration
                   </p>
                   <p class="text-xs text-[#888] mt-3 leading-relaxed">
-                    Supported Letter of Credit (LC) and bank guarantee documentation, compliance checklists, procurement logs, and office expense reconciliation.
+                     Supported Letter of Credit (LC) and bank guarantee documentation, compliance checklists, procurement
+                    logs, and office expense reconciliation.
                   </p>
-                  <div class="mt-4 inline-flex items-center gap-2 text-[11px] atlas-mono uppercase tracking-[0.2em] text-[#e8b83a]">
-                    <span>Inspect Role Details</span>
-                    <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
-                  </div>
-                </div>
-
-                <div
-                  role="button"
-                  tabindex="0"
-                  data-home-role="3"
-                  data-cur="Inspect"
-                  class="reveal-up atlas-spotlight-card rounded-xl p-6 sm:p-8 cursor-pointer group relative"
-                >
-                  <span class="absolute -left-[35px] sm:-left-[47px] top-8 w-3.5 h-3.5 rounded-full bg-[#1f1f1f] border-2 border-white/40 ring-4 ring-[#0e0e0e]"></span>
-                  <div class="flex flex-wrap items-center justify-between gap-2">
-                    <span class="atlas-mono text-[11px] uppercase tracking-[0.22em] text-[#aaa]">
-                      Academic Credentials · Tribhuvan University
-                    </span>
-                    <span class="text-[11px] atlas-mono text-[#777]">Kathmandu, Nepal</span>
-                  </div>
-                  <h3 class="atlas-display text-2xl sm:text-3xl text-white mt-2 group-hover:text-[#e8b83a] transition-colors">
-                    Master &amp; Bachelor of Business Studies (MBS · BBS)
-                  </h3>
-                  <p class="text-sm font-medium text-[#ccc] mt-1">
-                    Finance, Accounting &amp; Organizational Management · SLC Distinction (73.13%)
-                  </p>
-                  <p class="text-xs text-[#888] mt-3 leading-relaxed">
-                    Grounded in corporate finance, risk management principles, financial statement analysis, and institutional governance.
-                  </p>
-                  <div class="mt-4 inline-flex items-center gap-2 text-[11px] atlas-mono uppercase tracking-[0.2em] text-[#e8b83a]">
-                    <span>Inspect Academic Record</span>
+                  <div
+                    class="mt-4 inline-flex items-center gap-2 text-[11px] atlas-mono uppercase tracking-[0.2em] text-[#e8b83a]">
+                    <span>Inspect Role Record</span>
                     <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
                   </div>
                 </div>
@@ -832,15 +755,14 @@
           </section>
 
           <!-- SECTION 4: CURRENT APEX CARD -->
-          <section
-            id="milestones"
-            class="px-6 sm:px-12 xl:px-20 py-24 border-b border-white/[0.05] relative overflow-hidden"
-          >
+          <section id="milestones"
+            class="px-6 sm:px-12 xl:px-20 py-24 border-b border-white/[0.05] relative overflow-hidden">
             <div class="max-w-6xl mx-auto">
-              <div class="reveal-up atlas-spotlight-card bg-[#121212] border border-[#e8b83a]/30 rounded-2xl p-8 sm:p-12 lg:p-14 space-y-6">
+              <div
+                class="reveal-up atlas-spotlight-card bg-[#121212] border border-[#e8b83a]/30 rounded-2xl p-8 sm:p-12 lg:p-14 space-y-6">
                 <div class="flex flex-wrap items-center justify-between gap-3">
                   <span class="atlas-mono text-xs uppercase tracking-[0.24em] text-[#e8b83a]">
-                    NODE 05 · CURRENT APEX
+                    NODE 03 · CURRENT APEX
                   </span>
                   <span class="atlas-mono text-xs sm:text-sm text-[#888]">2024 — PRESENT</span>
                 </div>
@@ -850,10 +772,12 @@
                 </h3>
 
                 <p class="text-base sm:text-[17px] leading-[1.85] text-[#b0aca3] max-w-4xl">
-                  Spearheading digital policy issuance, corporate group policy onboarding, online renewals/revivals, and end-to-end payment gateway reconciliation at IME Life Insurance.
+                  Spearheading digital policy issuance, corporate group policy onboarding, online renewals/revivals, and
+                  end-to-end payment gateway reconciliation at IME Life Insurance.
                 </p>
 
-                <div class="pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div
+                  class="pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <p class="atlas-mono text-[11px] uppercase tracking-[0.22em] text-[#777]">Key Deliverables</p>
                   <p class="text-xs sm:text-sm atlas-mono text-[#e8b83a]">
                     Group Underwriting · Online Issuance · Gateway Settlement
@@ -864,21 +788,24 @@
           </section>
 
           <!-- SECTION 5: OPERATING PHILOSOPHY -->
-          <section id="contact-philosophy" class="px-6 sm:px-12 xl:px-20 py-24 relative">
-            <div class="max-w-4xl mx-auto">
+          <section id="contact-philosophy" class="px-6 sm:px-12 xl:pr-20 xl:pl-0 py-24 relative">
+            <div class="w-full">
               <div class="reveal-up space-y-6">
                 <p class="atlas-mono text-[11px] uppercase tracking-[0.28em] text-[#e8b83a]">
-                  05 · Operating Philosophy
+                  04 · Operating Philosophy
                 </p>
                 <h2 class="atlas-display text-4xl sm:text-5xl text-white font-normal leading-tight">
                   Precision in Every Policy, Clarity in Every Ledger.
                 </h2>
-                <blockquote class="pl-5 border-l-2 border-[#e8b83a] text-base sm:text-lg text-[#c7c2b8] font-light leading-[1.85]">
-                  “Modern financial institutions earn trust twice: first through human reliability at the counter, and second through frictionless, accurate digital systems behind the screen.”
+                <blockquote
+                  class="pl-5 border-l-2 border-[#e8b83a] text-base sm:text-lg text-[#c7c2b8] font-light leading-[1.85]">
+                  “Modern financial institutions earn trust twice: first through human reliability at the counter, and
+                  second through frictionless, accurate digital systems behind the screen.”
                 </blockquote>
               </div>
 
-              <footer class="mt-20 pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] atlas-mono text-[#666]">
+              <footer
+                class="mt-20 pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] atlas-mono text-[#666]">
                 <span>ANISH MANANDHAR · VERTICAL ATLAS PORTFOLIO</span>
                 <span>KATHMANDU, NEPAL · © 2026</span>
               </footer>
@@ -890,11 +817,8 @@
         <!--  PAGE 2: GALLERY (STAR MAP ATLAS)                          -->
         <!-- ========================================================== -->
         <div data-page-panel="gallery" class="hidden">
-          <div
-            id="starmap-container"
-            style="background: radial-gradient(ellipse at 30% 20%, #14122a, #07070d 70%);"
-            class="relative w-full min-h-screen lg:h-screen overflow-hidden"
-          >
+          <div id="starmap-container" style="background: radial-gradient(ellipse at 30% 20%, #14122a, #07070d 70%);"
+            class="relative w-full min-h-screen lg:h-screen overflow-hidden">
             <div class="hidden lg:block absolute inset-0">
               <div class="absolute left-11 top-10 z-[3] pointer-events-none">
                 <h2 class="font-display text-[38px] text-white leading-none">Star Map</h2>
@@ -903,17 +827,9 @@
                 </small>
               </div>
 
-              <div
-                id="starmap-world"
-                class="absolute left-0 top-0 h-full w-[160%] will-change-transform"
-              >
-                <svg
-                  id="starmap-svg"
-                  class="absolute inset-0 w-full h-full pointer-events-none"
-                  viewBox="0 0 100 100"
-                  preserveAspectRatio="none"
-                  aria-hidden="true"
-                ></svg>
+              <div id="starmap-world" class="absolute left-0 top-0 h-full w-[160%] will-change-transform">
+                <svg id="starmap-svg" class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 100 100"
+                  preserveAspectRatio="none" aria-hidden="true"></svg>
               </div>
             </div>
 
@@ -934,25 +850,19 @@
         <!-- ========================================================== -->
         <div data-page-panel="about" class="hidden">
           <div class="js-spotlight-card relative overflow-hidden group bg-[#0e0e0e] min-h-screen w-full">
-            <div aria-hidden="true" class="js-spotlight-glow pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
+            <div aria-hidden="true"
+              class="js-spotlight-glow pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+            </div>
             <div class="grid grid-cols-1 lg:grid-cols-2 min-h-screen w-full items-start">
-              <div
-                data-cur="Anish"
-                class="relative flex items-start justify-center overflow-hidden group/portrait pt-2 lg:pt-4"
-              >
-                <div
-                  aria-hidden="true"
-                  class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_55%_at_50%_42%,rgba(232,184,58,0.06),transparent_72%)]"
-                ></div>
+              <div data-cur="Anish"
+                class="relative flex items-start justify-center overflow-hidden group/portrait pt-2 lg:pt-4">
+                <div aria-hidden="true"
+                  class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_55%_at_50%_42%,rgba(232,184,58,0.06),transparent_72%)]">
+                </div>
                 <div class="relative w-full">
-                  <img
-                    src="./assets/anish-profile-cutout.png"
-                    alt="Anish Manandhar"
-                    width="481"
-                    height="537"
+                  <img src="./assets/anish-profile-cutout.png" alt="Anish Manandhar" width="481" height="537"
                     style="mask-image: linear-gradient(to bottom, #000 0%, #000 78%, transparent 100%); -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 78%, transparent 100%);"
-                    class="w-full h-auto block grayscale contrast-125 group-hover/portrait:grayscale-0 group-hover/portrait:scale-[1.03] transition-all duration-1000 ease-out"
-                  />
+                    class="w-full h-auto block grayscale contrast-125 group-hover/portrait:grayscale-0 group-hover/portrait:scale-[1.03] transition-all duration-1000 ease-out" />
                 </div>
               </div>
 
@@ -960,16 +870,26 @@
                 <div class="max-w-xl">
                   <div class="space-y-4 text-[14px] leading-[1.85] text-[#D1D5DB] font-light">
                     <p>
-                      I am Anish Manandhar, a dedicated insurance professional working in Digital &amp; Corporate Underwriting at IME Life Insurance Company Limited, Nepal. My professional interests lie at the intersection of insurance, technology, financial services and digital innovation.
+                      I am Anish Manandhar, a dedicated insurance professional working in Digital &amp; Corporate
+                      Underwriting at IME Life Insurance Company Limited, Nepal. My professional interests lie at the
+                      intersection of insurance, technology, financial services and digital innovation.
                     </p>
                     <p>
-                      Throughout my career, I have developed practical experience in digital insurance operations, corporate and group insurance, digital product development, payment gateway integration, and insurance system enhancement. I actively work on improving operational processes, supporting digital initiatives, coordinating system developments, and implementing technology-driven solutions that make insurance services more efficient and accessible.
+                      Throughout my career, I have developed practical experience in digital insurance operations,
+                      corporate and group insurance, digital product development, payment gateway integration, and
+                      insurance system enhancement. I actively work on improving operational processes, supporting
+                      digital initiatives, coordinating system developments, and implementing technology-driven
+                      solutions that make insurance services more efficient and accessible.
                     </p>
                     <p>
-                      My professional journey also includes experience in financial services and administrative operations, which has helped me develop a broader understanding of business operations, customer service, financial processes and organizational coordination.
+                      My professional journey also includes experience in financial services and administrative
+                      operations, which has helped me develop a broader understanding of business operations, customer
+                      service, financial processes and organizational coordination.
                     </p>
                     <p>
-                      I am passionate about exploring new technologies, solving practical business challenges and continuously improving the way things work. I believe that meaningful innovation comes from combining industry knowledge, technology and a commitment to continuous learning.
+                      I am passionate about exploring new technologies, solving practical business challenges and
+                      continuously improving the way things work. I believe that meaningful innovation comes from
+                      combining industry knowledge, technology and a commitment to continuous learning.
                     </p>
                   </div>
 
@@ -989,7 +909,8 @@
                     </div>
                     <div>
                       <p class="font-display text-2xl sm:text-3xl text-white">BBS</p>
-                      <p class="text-[10px] uppercase tracking-widest text-[#666] mt-0.5">Henry Ford International College</p>
+                      <p class="text-[10px] uppercase tracking-widest text-[#666] mt-0.5">Henry Ford International
+                        College</p>
                     </div>
                     <div>
                       <p class="font-display text-2xl sm:text-3xl text-white">
@@ -1002,19 +923,24 @@
                   <div class="mt-8 grid grid-cols-3 gap-5 sm:gap-8 text-center">
                     <div class="flex flex-col items-center group/ref">
                       <div class="relative w-20 h-20 sm:w-24 sm:h-24 flex items-center justify-center">
-                        <span class="absolute inset-0 rounded-full border border-dashed border-[#e8b83a]/0 group-hover/ref:border-[#e8b83a]/80 animate-spin-slow transition-colors duration-300"></span>
-                        <div class="w-[70px] h-[70px] sm:w-[84px] sm:h-[84px] rounded-full bg-[#191919] border border-[#2b2b2b] group-hover/ref:border-[#e8b83a] flex items-center justify-center transition-colors">
+                        <span
+                          class="absolute inset-0 rounded-full border border-dashed border-[#e8b83a]/0 group-hover/ref:border-[#e8b83a]/80 animate-spin-slow transition-colors duration-300"></span>
+                        <div
+                          class="w-[70px] h-[70px] sm:w-[84px] sm:h-[84px] rounded-full bg-[#191919] border border-[#2b2b2b] group-hover/ref:border-[#e8b83a] flex items-center justify-center transition-colors">
                           <span class="font-display text-2xl text-[#e8b83a]">PKK</span>
                         </div>
                       </div>
                       <h3 class="mt-3.5 text-sm font-semibold text-white">Pawan Kumar Khadka</h3>
-                      <p class="mt-0.5 text-[11px] text-[#666666] leading-snug">Chief Executive Officer · IME Life Insurance</p>
+                      <p class="mt-0.5 text-[11px] text-[#666666] leading-snug">Chief Executive Officer · IME Life
+                        Insurance</p>
                     </div>
 
                     <div class="flex flex-col items-center group/ref">
                       <div class="relative w-20 h-20 sm:w-24 sm:h-24 flex items-center justify-center">
-                        <span class="absolute inset-0 rounded-full border border-dashed border-[#e8b83a]/0 group-hover/ref:border-[#e8b83a]/80 animate-spin-slow transition-colors duration-300"></span>
-                        <div class="w-[70px] h-[70px] sm:w-[84px] sm:h-[84px] rounded-full bg-[#191919] border border-[#2b2b2b] group-hover/ref:border-[#e8b83a] flex items-center justify-center transition-colors">
+                        <span
+                          class="absolute inset-0 rounded-full border border-dashed border-[#e8b83a]/0 group-hover/ref:border-[#e8b83a]/80 animate-spin-slow transition-colors duration-300"></span>
+                        <div
+                          class="w-[70px] h-[70px] sm:w-[84px] sm:h-[84px] rounded-full bg-[#191919] border border-[#2b2b2b] group-hover/ref:border-[#e8b83a] flex items-center justify-center transition-colors">
                           <span class="font-display text-2xl text-[#e8b83a]">NW</span>
                         </div>
                       </div>
@@ -1024,8 +950,10 @@
 
                     <div class="flex flex-col items-center group/ref">
                       <div class="relative w-20 h-20 sm:w-24 sm:h-24 flex items-center justify-center">
-                        <span class="absolute inset-0 rounded-full border border-dashed border-[#e8b83a]/0 group-hover/ref:border-[#e8b83a]/80 animate-spin-slow transition-colors duration-300"></span>
-                        <div class="w-[70px] h-[70px] sm:w-[84px] sm:h-[84px] rounded-full bg-[#191919] border border-[#2b2b2b] group-hover/ref:border-[#e8b83a] flex items-center justify-center transition-colors">
+                        <span
+                          class="absolute inset-0 rounded-full border border-dashed border-[#e8b83a]/0 group-hover/ref:border-[#e8b83a]/80 animate-spin-slow transition-colors duration-300"></span>
+                        <div
+                          class="w-[70px] h-[70px] sm:w-[84px] sm:h-[84px] rounded-full bg-[#191919] border border-[#2b2b2b] group-hover/ref:border-[#e8b83a] flex items-center justify-center transition-colors">
                           <span class="font-display text-2xl text-[#e8b83a]">MM</span>
                         </div>
                       </div>
@@ -1043,23 +971,32 @@
         <!--  PAGE 4: EXPERIENCE                                        -->
         <!-- ========================================================== -->
         <div data-page-panel="experience" class="hidden">
-          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 xl:grid-rows-[1fr_repeat(8,auto)_1fr] min-h-screen w-full">
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 xl:grid-rows-[1fr_repeat(8,auto)_1fr] min-h-screen w-full">
 
             <!-- Column 1: IME Life -->
-            <div class="js-spotlight-card relative overflow-hidden group w-full min-h-[600px] lg:min-h-screen xl:min-h-0 px-8 py-14 flex flex-col justify-center xl:grid xl:grid-rows-subgrid xl:row-[span_10_/_span_10] xl:justify-items-start border-r border-white/[0.04]">
-              <div aria-hidden="true" class="js-spotlight-glow pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
-              <span class="absolute top-0 left-0 right-0 h-[2px] bg-[#e8b83a] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 z-20"></span>
-              <img src="./assets/ime.png" alt="IME Life Insurance Company Limited" class="absolute inset-0 w-full h-full object-cover object-center grayscale brightness-[0.28] group-hover:brightness-[0.46] group-hover:scale-105 transition-all duration-700 ease-out" />
+            <div
+              class="js-spotlight-card relative overflow-hidden group w-full min-h-[600px] lg:min-h-screen xl:min-h-0 px-8 py-14 flex flex-col justify-center xl:grid xl:grid-rows-subgrid xl:row-[span_10_/_span_10] xl:justify-items-start border-r border-white/[0.04]">
+              <div aria-hidden="true"
+                class="js-spotlight-glow pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+              </div>
+              <span
+                class="absolute top-0 left-0 right-0 h-[2px] bg-[#e8b83a] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 z-20"></span>
+              <img src="./assets/ime.png" alt="IME Life Insurance Company Limited"
+                class="absolute inset-0 w-full h-full object-cover object-center grayscale brightness-[0.28] group-hover:brightness-[0.46] group-hover:scale-105 transition-all duration-700 ease-out" />
               <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/45 to-black/85"></div>
               <div class="relative z-20 flex flex-col items-start w-full xl:contents">
                 <div class="hidden xl:block" aria-hidden="true"></div>
                 <div class="relative z-20 flex flex-col items-start w-full">
                   <span class="font-mono text-[10px] tracking-[0.25em] text-[#e8b83a]/80 mb-2">01</span>
-                  <h2 class="text-[22px] font-bold text-white leading-snug group-hover:text-[#e8b83a] transition-colors">IME Life Insurance Company Limited</h2>
+                  <h2
+                    class="text-[22px] font-bold text-white leading-snug group-hover:text-[#e8b83a] transition-colors">
+                    IME Life Insurance Company Limited</h2>
                 </div>
                 <div class="relative z-20 w-full mt-8">
                   <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8a8a8a]">ROLE</p>
-                  <p class="text-[14px] font-medium text-white mt-0.5">Digital Insurance Operations &amp; Corporate Underwriting Management</p>
+                  <p class="text-[14px] font-medium text-white mt-0.5">Digital Insurance Operations &amp; Corporate
+                    Underwriting Management</p>
                 </div>
                 <div class="relative z-20 w-full mt-5">
                   <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8a8a8a]">PERIOD</p>
@@ -1078,8 +1015,10 @@
                 </p>
                 <div class="relative z-20 mt-4">
                   <div class="js-magnetic inline-block">
-                    <button type="button" data-cur="Explore" data-job-idx="0" class="group/btn relative overflow-hidden border border-[#e8b83a] text-[#e8b83a] hover:text-black text-[11px] font-semibold uppercase tracking-[0.22em] px-5 py-2 transition-colors duration-300">
-                      <span class="absolute inset-0 bg-[#e8b83a] translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300 ease-out"></span>
+                    <button type="button" data-cur="Explore" data-job-idx="0"
+                      class="group/btn relative overflow-hidden border border-[#e8b83a] text-[#e8b83a] hover:text-black text-[11px] font-semibold uppercase tracking-[0.22em] px-5 py-2 transition-colors duration-300">
+                      <span
+                        class="absolute inset-0 bg-[#e8b83a] translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300 ease-out"></span>
                       <span class="relative z-10">EXPLORE</span>
                     </button>
                   </div>
@@ -1089,20 +1028,28 @@
             </div>
 
             <!-- Column 2: Satkar -->
-            <div class="js-spotlight-card relative overflow-hidden group w-full min-h-[600px] lg:min-h-screen xl:min-h-0 px-8 py-14 flex flex-col justify-center xl:grid xl:grid-rows-subgrid xl:row-[span_10_/_span_10] xl:justify-items-start border-r border-white/[0.04]">
-              <div aria-hidden="true" class="js-spotlight-glow pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
-              <span class="absolute top-0 left-0 right-0 h-[2px] bg-[#e8b83a] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 z-20"></span>
-              <img src="./assets/anish-suit.jpg" alt="Satkar Saving and Credit Co-operative Limited" class="absolute inset-0 w-full h-full object-cover object-center grayscale brightness-[0.28] group-hover:brightness-[0.46] group-hover:scale-105 transition-all duration-700 ease-out" />
+            <div
+              class="js-spotlight-card relative overflow-hidden group w-full min-h-[600px] lg:min-h-screen xl:min-h-0 px-8 py-14 flex flex-col justify-center xl:grid xl:grid-rows-subgrid xl:row-[span_10_/_span_10] xl:justify-items-start border-r border-white/[0.04]">
+              <div aria-hidden="true"
+                class="js-spotlight-glow pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+              </div>
+              <span
+                class="absolute top-0 left-0 right-0 h-[2px] bg-[#e8b83a] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 z-20"></span>
+              <img src="./assets/anish-suit.jpg" alt="Satkar Saving and Credit Co-operative Limited"
+                class="absolute inset-0 w-full h-full object-cover object-center grayscale brightness-[0.28] group-hover:brightness-[0.46] group-hover:scale-105 transition-all duration-700 ease-out" />
               <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/45 to-black/85"></div>
               <div class="relative z-20 flex flex-col items-start w-full xl:contents">
                 <div class="hidden xl:block" aria-hidden="true"></div>
                 <div class="relative z-20 flex flex-col items-start w-full">
                   <span class="font-mono text-[10px] tracking-[0.25em] text-[#e8b83a]/80 mb-2">02</span>
-                  <h2 class="text-[22px] font-bold text-white leading-snug group-hover:text-[#e8b83a] transition-colors">Satkar Saving and Credit Co-operative Limited</h2>
+                  <h2
+                    class="text-[22px] font-bold text-white leading-snug group-hover:text-[#e8b83a] transition-colors">
+                    Satkar Saving and Credit Co-operative Limited</h2>
                 </div>
                 <div class="relative z-20 w-full mt-8">
                   <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8a8a8a]">ROLE</p>
-                  <p class="text-[14px] font-medium text-white mt-0.5">Financial Transaction Management &amp; Customer Service</p>
+                  <p class="text-[14px] font-medium text-white mt-0.5">Financial Transaction Management &amp; Customer
+                    Service</p>
                 </div>
                 <div class="relative z-20 w-full mt-5">
                   <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8a8a8a]">PERIOD</p>
@@ -1121,8 +1068,10 @@
                 </p>
                 <div class="relative z-20 mt-4">
                   <div class="js-magnetic inline-block">
-                    <button type="button" data-cur="Explore" data-job-idx="1" class="group/btn relative overflow-hidden border border-[#e8b83a] text-[#e8b83a] hover:text-black text-[11px] font-semibold uppercase tracking-[0.22em] px-5 py-2 transition-colors duration-300">
-                      <span class="absolute inset-0 bg-[#e8b83a] translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300 ease-out"></span>
+                    <button type="button" data-cur="Explore" data-job-idx="1"
+                      class="group/btn relative overflow-hidden border border-[#e8b83a] text-[#e8b83a] hover:text-black text-[11px] font-semibold uppercase tracking-[0.22em] px-5 py-2 transition-colors duration-300">
+                      <span
+                        class="absolute inset-0 bg-[#e8b83a] translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300 ease-out"></span>
                       <span class="relative z-10">EXPLORE</span>
                     </button>
                   </div>
@@ -1132,20 +1081,28 @@
             </div>
 
             <!-- Column 3: Tech One -->
-            <div class="js-spotlight-card relative overflow-hidden group w-full min-h-[600px] lg:min-h-screen xl:min-h-0 px-8 py-14 flex flex-col justify-center xl:grid xl:grid-rows-subgrid xl:row-[span_10_/_span_10] xl:justify-items-start border-r border-white/[0.04]">
-              <div aria-hidden="true" class="js-spotlight-glow pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
-              <span class="absolute top-0 left-0 right-0 h-[2px] bg-[#e8b83a] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 z-20"></span>
-              <img src="./assets/Wedding.png" alt="Tech One Global Nepal Pvt Limited" class="absolute inset-0 w-full h-full object-cover object-center grayscale brightness-[0.28] group-hover:brightness-[0.46] group-hover:scale-105 transition-all duration-700 ease-out" />
+            <div
+              class="js-spotlight-card relative overflow-hidden group w-full min-h-[600px] lg:min-h-screen xl:min-h-0 px-8 py-14 flex flex-col justify-center xl:grid xl:grid-rows-subgrid xl:row-[span_10_/_span_10] xl:justify-items-start border-r border-white/[0.04]">
+              <div aria-hidden="true"
+                class="js-spotlight-glow pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+              </div>
+              <span
+                class="absolute top-0 left-0 right-0 h-[2px] bg-[#e8b83a] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 z-20"></span>
+              <img src="./assets/Wedding.png" alt="Tech One Global Nepal Pvt Limited"
+                class="absolute inset-0 w-full h-full object-cover object-center grayscale brightness-[0.28] group-hover:brightness-[0.46] group-hover:scale-105 transition-all duration-700 ease-out" />
               <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/45 to-black/85"></div>
               <div class="relative z-20 flex flex-col items-start w-full xl:contents">
                 <div class="hidden xl:block" aria-hidden="true"></div>
                 <div class="relative z-20 flex flex-col items-start w-full">
                   <span class="font-mono text-[10px] tracking-[0.25em] text-[#e8b83a]/80 mb-2">03</span>
-                  <h2 class="text-[22px] font-bold text-white leading-snug group-hover:text-[#e8b83a] transition-colors">Tech One Global Nepal Pvt Limited</h2>
+                  <h2
+                    class="text-[22px] font-bold text-white leading-snug group-hover:text-[#e8b83a] transition-colors">
+                    Tech One Global Nepal Pvt Limited</h2>
                 </div>
                 <div class="relative z-20 w-full mt-8">
                   <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8a8a8a]">ROLE</p>
-                  <p class="text-[14px] font-medium text-white mt-0.5">Administrative Operations &amp; Customer Support</p>
+                  <p class="text-[14px] font-medium text-white mt-0.5">Administrative Operations &amp; Customer Support
+                  </p>
                 </div>
                 <div class="relative z-20 w-full mt-5">
                   <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8a8a8a]">PERIOD</p>
@@ -1164,8 +1121,10 @@
                 </p>
                 <div class="relative z-20 mt-4">
                   <div class="js-magnetic inline-block">
-                    <button type="button" data-cur="Explore" data-job-idx="2" class="group/btn relative overflow-hidden border border-[#e8b83a] text-[#e8b83a] hover:text-black text-[11px] font-semibold uppercase tracking-[0.22em] px-5 py-2 transition-colors duration-300">
-                      <span class="absolute inset-0 bg-[#e8b83a] translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300 ease-out"></span>
+                    <button type="button" data-cur="Explore" data-job-idx="2"
+                      class="group/btn relative overflow-hidden border border-[#e8b83a] text-[#e8b83a] hover:text-black text-[11px] font-semibold uppercase tracking-[0.22em] px-5 py-2 transition-colors duration-300">
+                      <span
+                        class="absolute inset-0 bg-[#e8b83a] translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300 ease-out"></span>
                       <span class="relative z-10">EXPLORE</span>
                     </button>
                   </div>
@@ -1175,16 +1134,23 @@
             </div>
 
             <!-- Column 4: NCC Bank -->
-            <div class="js-spotlight-card relative overflow-hidden group w-full min-h-[600px] lg:min-h-screen xl:min-h-0 px-8 py-14 flex flex-col justify-center xl:grid xl:grid-rows-subgrid xl:row-[span_10_/_span_10] xl:justify-items-start border-r border-white/[0.04]">
-              <div aria-hidden="true" class="js-spotlight-glow pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
-              <span class="absolute top-0 left-0 right-0 h-[2px] bg-[#e8b83a] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 z-20"></span>
-              <img src="./assets/anish-suit.jpg" alt="Nepal Credit &amp; Commerce Bank Limited" class="absolute inset-0 w-full h-full object-cover object-center grayscale brightness-[0.28] group-hover:brightness-[0.46] group-hover:scale-105 transition-all duration-700 ease-out" />
+            <div
+              class="js-spotlight-card relative overflow-hidden group w-full min-h-[600px] lg:min-h-screen xl:min-h-0 px-8 py-14 flex flex-col justify-center xl:grid xl:grid-rows-subgrid xl:row-[span_10_/_span_10] xl:justify-items-start border-r border-white/[0.04]">
+              <div aria-hidden="true"
+                class="js-spotlight-glow pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+              </div>
+              <span
+                class="absolute top-0 left-0 right-0 h-[2px] bg-[#e8b83a] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 z-20"></span>
+              <img src="./assets/anish-suit.jpg" alt="Nepal Credit &amp; Commerce Bank Limited"
+                class="absolute inset-0 w-full h-full object-cover object-center grayscale brightness-[0.28] group-hover:brightness-[0.46] group-hover:scale-105 transition-all duration-700 ease-out" />
               <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/45 to-black/85"></div>
               <div class="relative z-20 flex flex-col items-start w-full xl:contents">
                 <div class="hidden xl:block" aria-hidden="true"></div>
                 <div class="relative z-20 flex flex-col items-start w-full">
                   <span class="font-mono text-[10px] tracking-[0.25em] text-[#e8b83a]/80 mb-2">04</span>
-                  <h2 class="text-[22px] font-bold text-white leading-snug group-hover:text-[#e8b83a] transition-colors">Nepal Credit &amp; Commerce Bank Limited</h2>
+                  <h2
+                    class="text-[22px] font-bold text-white leading-snug group-hover:text-[#e8b83a] transition-colors">
+                    Nepal Credit &amp; Commerce Bank Limited</h2>
                 </div>
                 <div class="relative z-20 w-full mt-8">
                   <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8a8a8a]">ROLE</p>
@@ -1200,15 +1166,18 @@
                 </div>
                 <div class="relative z-20 w-full mt-5">
                   <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8a8a8a]">FOCUS</p>
-                  <p class="text-[14px] font-medium text-white mt-0.5">Banking Operations – Centralized Trade Finance Unit</p>
+                  <p class="text-[14px] font-medium text-white mt-0.5">Banking Operations – Centralized Trade Finance
+                    Unit</p>
                 </div>
                 <p class="relative z-20 mt-10 text-3xl font-extrabold text-white tracking-tight">
                   <span data-count-to="3" data-count-decimals="0" data-count-suffix=" Mth">0 Mth</span>
                 </p>
                 <div class="relative z-20 mt-4">
                   <div class="js-magnetic inline-block">
-                    <button type="button" data-cur="Explore" data-job-idx="3" class="group/btn relative overflow-hidden border border-[#e8b83a] text-[#e8b83a] hover:text-black text-[11px] font-semibold uppercase tracking-[0.22em] px-5 py-2 transition-colors duration-300">
-                      <span class="absolute inset-0 bg-[#e8b83a] translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300 ease-out"></span>
+                    <button type="button" data-cur="Explore" data-job-idx="3"
+                      class="group/btn relative overflow-hidden border border-[#e8b83a] text-[#e8b83a] hover:text-black text-[11px] font-semibold uppercase tracking-[0.22em] px-5 py-2 transition-colors duration-300">
+                      <span
+                        class="absolute inset-0 bg-[#e8b83a] translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300 ease-out"></span>
                       <span class="relative z-10">EXPLORE</span>
                     </button>
                   </div>
@@ -1225,9 +1194,14 @@
         <div data-page-panel="contact" class="hidden">
           <div class="w-full">
             <div class="grid grid-cols-1 lg:grid-cols-12 min-h-[78vh]">
-              <div class="lg:col-span-5 bg-[#e8b83a] text-black p-10 sm:p-12 xl:p-14 flex flex-col justify-center relative overflow-hidden">
-                <div class="pointer-events-none absolute -right-24 -bottom-24 w-72 h-72 rounded-full border border-black/10"></div>
-                <div class="pointer-events-none absolute -right-12 -bottom-12 w-48 h-48 rounded-full border border-black/10"></div>
+              <div
+                class="lg:col-span-5 bg-[#e8b83a] text-black p-10 sm:p-12 xl:p-14 flex flex-col justify-center relative overflow-hidden">
+                <div
+                  class="pointer-events-none absolute -right-24 -bottom-24 w-72 h-72 rounded-full border border-black/10">
+                </div>
+                <div
+                  class="pointer-events-none absolute -right-12 -bottom-12 w-48 h-48 rounded-full border border-black/10">
+                </div>
 
                 <div class="relative z-10">
                   <h2 class="text-2xl sm:text-[30px] font-medium tracking-tight text-black">
@@ -1239,8 +1213,14 @@
 
                   <div class="mt-9 space-y-6">
                     <div class="flex items-center gap-4">
-                      <div class="w-12 h-12 rounded-full border border-black/20 flex items-center justify-center shrink-0">
-                        <svg class="w-4 h-4 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                      <div
+                        class="w-12 h-12 rounded-full border border-black/20 flex items-center justify-center shrink-0">
+                        <svg class="w-4 h-4 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path
+                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                          <circle cx="12" cy="10" r="3" />
+                        </svg>
                       </div>
                       <p class="text-[13px] leading-snug text-black/85">
                         <strong class="font-semibold text-black">Address:</strong>
@@ -1250,26 +1230,34 @@
 
                     <div class="flex items-center justify-between gap-2">
                       <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-full border border-black/20 flex items-center justify-center shrink-0">
-                          <svg class="w-4 h-4 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <div
+                          class="w-12 h-12 rounded-full border border-black/20 flex items-center justify-center shrink-0">
+                          <svg class="w-4 h-4 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                          </svg>
                         </div>
                         <p class="text-[13px] text-black/85">
                           <strong class="font-semibold text-black">Phone:</strong>
                           <a href="tel:+9779803088104" class="hover:underline">+977 980-3088104</a>
                         </p>
                       </div>
-                      <button
-                        type="button"
-                        data-cur="Copy"
-                        data-copy-val="+9779803088104"
-                        class="inline-flex items-center gap-1 px-2.5 py-1 bg-black/10 hover:bg-black hover:text-[#e8b83a] text-[10px] font-mono uppercase tracking-wider transition-colors shrink-0"
-                      >
+                      <button type="button" data-cur="Copy" data-copy-val="+9779803088104"
+                        class="inline-flex items-center gap-1 px-2.5 py-1 bg-black/10 hover:bg-black hover:text-[#e8b83a] text-[10px] font-mono uppercase tracking-wider transition-colors shrink-0">
                         <span class="js-copy-idle inline-flex items-center gap-1">
-                          <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                          <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                          </svg>
                           Copy
                         </span>
                         <span class="js-copy-done hidden inline-flex items-center gap-1">
-                          <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                          <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12" />
+                          </svg>
                           Copied
                         </span>
                       </button>
@@ -1277,62 +1265,81 @@
 
                     <div class="flex items-center justify-between gap-2">
                       <div class="flex items-center gap-4 min-w-0">
-                        <div class="w-12 h-12 rounded-full border border-black/20 flex items-center justify-center shrink-0">
-                          <svg class="w-4 h-4 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
+                        <div
+                          class="w-12 h-12 rounded-full border border-black/20 flex items-center justify-center shrink-0">
+                          <svg class="w-4 h-4 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                              d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+                            <path d="m21.854 2.147-10.94 10.939" />
+                          </svg>
                         </div>
                         <p class="text-[13px] text-black/85 break-all">
                           <strong class="font-semibold text-black">Email:</strong>
                           <a href="mailto:aneesayami@gmail.com" class="hover:underline">aneesayami@gmail.com</a>
                         </p>
                       </div>
-                      <button
-                        type="button"
-                        data-cur="Copy"
-                        data-copy-val="aneesayami@gmail.com"
-                        class="inline-flex items-center gap-1 px-2.5 py-1 bg-black/10 hover:bg-black hover:text-[#e8b83a] text-[10px] font-mono uppercase tracking-wider transition-colors shrink-0"
-                      >
+                      <button type="button" data-cur="Copy" data-copy-val="aneesayami@gmail.com"
+                        class="inline-flex items-center gap-1 px-2.5 py-1 bg-black/10 hover:bg-black hover:text-[#e8b83a] text-[10px] font-mono uppercase tracking-wider transition-colors shrink-0">
                         <span class="js-copy-idle inline-flex items-center gap-1">
-                          <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                          <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                          </svg>
                           Copy
                         </span>
                         <span class="js-copy-done hidden inline-flex items-center gap-1">
-                          <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                          <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12" />
+                          </svg>
                           Copied
                         </span>
                       </button>
                     </div>
 
                     <div class="flex items-center gap-4">
-                      <div class="w-12 h-12 rounded-full border border-black/20 flex items-center justify-center shrink-0">
-                        <svg class="w-4 h-4 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                      <div
+                        class="w-12 h-12 rounded-full border border-black/20 flex items-center justify-center shrink-0">
+                        <svg class="w-4 h-4 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <circle cx="12" cy="12" r="10" />
+                          <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                          <path d="M2 12h20" />
+                        </svg>
                       </div>
                       <p class="text-[13px] text-black/85">
                         <strong class="font-semibold text-black">Resume:</strong>
-                        <a href="./assets/Anish_Manandhar_Resume.pdf" download class="underline font-medium">Download PDF</a>
+                        <a href="./assets/Anish_Manandhar_Resume.pdf" download class="underline font-medium">Download
+                          PDF</a>
                       </p>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <div class="js-spotlight-card relative overflow-hidden group lg:col-span-7 bg-[#111111] p-10 sm:p-12 xl:p-14 flex flex-col justify-center">
-                <div aria-hidden="true" class="js-spotlight-glow pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
+              <div
+                class="js-spotlight-card relative overflow-hidden group lg:col-span-7 bg-[#111111] p-10 sm:p-12 xl:p-14 flex flex-col justify-center">
+                <div aria-hidden="true"
+                  class="js-spotlight-glow pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+                </div>
                 <div class="relative z-20">
                   <h3 class="text-2xl font-bold uppercase tracking-wide text-white">GET IN TOUCH</h3>
 
                   <div id="contact-success" class="hidden mt-8 p-8 border border-[#e8b83a]/40 bg-[#161616]">
                     <p class="text-[#e8b83a] font-semibold flex items-center gap-2">
-                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12" />
+                      </svg>
                       Message Sent Successfully
                     </p>
                     <p class="mt-2 text-sm text-[#888888]">
                       Thank you for reaching out. Anish will respond shortly.
                     </p>
-                    <button
-                      type="button"
-                      id="contact-reset-btn"
-                      class="mt-5 bg-[#e8b83a] text-black rounded-full px-6 py-2.5 text-xs font-semibold hover:bg-white transition-colors"
-                    >
+                    <button type="button" id="contact-reset-btn"
+                      class="mt-5 bg-[#e8b83a] text-black rounded-full px-6 py-2.5 text-xs font-semibold hover:bg-white transition-colors">
                       Send Another Message
                     </button>
                   </div>
@@ -1340,52 +1347,38 @@
                   <form id="contact-form" class="mt-8 space-y-6">
                     <div class="grid sm:grid-cols-2 gap-6">
                       <div>
-                        <label class="block text-[11px] font-semibold uppercase tracking-wider text-[#666666] mb-1">FULL NAME</label>
-                        <input
-                          type="text"
-                          required
-                          placeholder="Name"
-                          class="w-full bg-transparent border-b border-[#2a2a2a] py-3 text-sm text-white placeholder-[#777777] focus:outline-none focus:border-[#e8b83a] transition-colors"
-                        />
+                        <label class="block text-[11px] font-semibold uppercase tracking-wider text-[#666666] mb-1">FULL
+                          NAME</label>
+                        <input type="text" required placeholder="Name"
+                          class="w-full bg-transparent border-b border-[#2a2a2a] py-3 text-sm text-white placeholder-[#777777] focus:outline-none focus:border-[#e8b83a] transition-colors" />
                       </div>
                       <div>
-                        <label class="block text-[11px] font-semibold uppercase tracking-wider text-[#666666] mb-1">EMAIL ADDRESS</label>
-                        <input
-                          type="email"
-                          required
-                          placeholder="Email"
-                          class="w-full bg-transparent border-b border-[#2a2a2a] py-3 text-sm text-white placeholder-[#777777] focus:outline-none focus:border-[#e8b83a] transition-colors"
-                        />
+                        <label
+                          class="block text-[11px] font-semibold uppercase tracking-wider text-[#666666] mb-1">EMAIL
+                          ADDRESS</label>
+                        <input type="email" required placeholder="Email"
+                          class="w-full bg-transparent border-b border-[#2a2a2a] py-3 text-sm text-white placeholder-[#777777] focus:outline-none focus:border-[#e8b83a] transition-colors" />
                       </div>
                     </div>
 
                     <div>
-                      <label class="block text-[11px] font-semibold uppercase tracking-wider text-[#666666] mb-1">SUBJECT</label>
-                      <input
-                        type="text"
-                        required
-                        placeholder="Subject"
-                        class="w-full bg-transparent border-b border-[#2a2a2a] py-3 text-sm text-white placeholder-[#777777] focus:outline-none focus:border-[#e8b83a] transition-colors"
-                      />
+                      <label
+                        class="block text-[11px] font-semibold uppercase tracking-wider text-[#666666] mb-1">SUBJECT</label>
+                      <input type="text" required placeholder="Subject"
+                        class="w-full bg-transparent border-b border-[#2a2a2a] py-3 text-sm text-white placeholder-[#777777] focus:outline-none focus:border-[#e8b83a] transition-colors" />
                     </div>
 
                     <div>
-                      <label class="block text-[11px] font-semibold uppercase tracking-wider text-[#666666] mb-1">MESSAGE</label>
-                      <textarea
-                        rows="4"
-                        required
-                        placeholder="Message"
-                        class="w-full bg-transparent border-b border-[#2a2a2a] py-3 text-sm text-white placeholder-[#777777] focus:outline-none focus:border-[#e8b83a] transition-colors resize-y"
-                      ></textarea>
+                      <label
+                        class="block text-[11px] font-semibold uppercase tracking-wider text-[#666666] mb-1">MESSAGE</label>
+                      <textarea rows="4" required placeholder="Message"
+                        class="w-full bg-transparent border-b border-[#2a2a2a] py-3 text-sm text-white placeholder-[#777777] focus:outline-none focus:border-[#e8b83a] transition-colors resize-y"></textarea>
                     </div>
 
                     <div class="pt-2">
                       <div class="js-magnetic inline-block">
-                        <button
-                          data-cur="Send"
-                          type="submit"
-                          class="bg-[#e8b83a] hover:bg-white text-black font-semibold text-sm px-8 py-3.5 rounded-full transition-all duration-300 shadow-[0_10px_28px_rgba(232,184,58,0.28)]"
-                        >
+                        <button data-cur="Send" type="submit"
+                          class="bg-[#e8b83a] hover:bg-white text-black font-semibold text-sm px-8 py-3.5 rounded-full transition-all duration-300 shadow-[0_10px_28px_rgba(232,184,58,0.28)]">
                           Send Message
                         </button>
                       </div>
@@ -1396,13 +1389,11 @@
             </div>
 
             <div class="w-full h-[380px] bg-[#161616] relative overflow-hidden">
-              <iframe
-                title="Kuleshwor-14, Kathmandu, Nepal"
+              <iframe title="Kuleshwor-14, Kathmandu, Nepal"
                 src="https://www.openstreetmap.org/export/embed.html?bbox=85.285%2C27.685%2C85.320%2C27.705&layer=mapnik&marker=27.6946%2C85.3016"
-                class="w-full h-full border-0 grayscale invert contrast-90 opacity-85"
-                loading="lazy"
-              ></iframe>
-              <div class="pointer-events-none absolute bottom-5 left-6 bg-black/85 backdrop-blur-md border border-[#e8b83a]/40 px-4 py-2.5">
+                class="w-full h-full border-0 grayscale invert contrast-90 opacity-85" loading="lazy"></iframe>
+              <div
+                class="pointer-events-none absolute bottom-5 left-6 bg-black/85 backdrop-blur-md border border-[#e8b83a]/40 px-4 py-2.5">
                 <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-[#e8b83a]">
                   KULESHOWR-14 · KATHMANDU
                 </p>
@@ -1418,19 +1409,12 @@
       <!-- ============================================================ -->
       <!--  HOME ROLE DETAILS MODAL                                     -->
       <!-- ============================================================ -->
-      <div
-        id="role-modal"
-        class="hidden fixed inset-0 z-[95] items-center justify-center bg-black/80 backdrop-blur-sm p-4"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="role-modal-title"
-      >
+      <div id="role-modal"
+        class="hidden fixed inset-0 z-[95] items-center justify-center bg-black/80 backdrop-blur-sm p-4" role="dialog"
+        aria-modal="true" aria-labelledby="role-modal-title">
         <div class="bg-[#141416] border border-[#e8b83a]/40 rounded-2xl max-w-xl w-full p-7 sm:p-9 shadow-2xl relative">
-          <button
-            type="button"
-            aria-label="Close modal"
-            class="js-close-role-modal absolute top-5 right-5 text-[#888] hover:text-[#e8b83a] atlas-mono text-sm px-2.5 py-1.5 rounded-lg"
-          >
+          <button type="button" aria-label="Close modal"
+            class="js-close-role-modal absolute top-5 right-5 text-[#888] hover:text-[#e8b83a] atlas-mono text-sm px-2.5 py-1.5 rounded-lg">
             ESC ✕
           </button>
           <p id="role-modal-period" class="atlas-mono text-[11px] uppercase tracking-[0.22em] text-[#e8b83a]"></p>
@@ -1438,10 +1422,8 @@
           <p id="role-modal-subtitle" class="text-sm text-[#bbb] mt-1"></p>
           <ul id="role-modal-bullets" class="mt-6 space-y-3 text-sm text-[#a6a29a] list-disc pl-5 leading-relaxed"></ul>
           <div class="mt-7 pt-4 border-t border-white/[0.08] flex justify-end">
-            <button
-              type="button"
-              class="js-close-role-modal px-5 py-2.5 bg-[#e8b83a] text-black text-xs font-semibold uppercase tracking-[0.18em] rounded-lg hover:bg-white transition-colors"
-            >
+            <button type="button"
+              class="js-close-role-modal px-5 py-2.5 bg-[#e8b83a] text-black text-xs font-semibold uppercase tracking-[0.18em] rounded-lg hover:bg-white transition-colors">
               Close Dossier
             </button>
           </div>
@@ -1451,36 +1433,32 @@
       <!-- ============================================================ -->
       <!--  STAR MAP CIRCULAR-IRIS LIGHTBOX                             -->
       <!-- ============================================================ -->
-      <div
-        id="starmap-lightbox"
+      <div id="starmap-lightbox"
         style="clip-path: circle(0% at 50% 50%); opacity: 0; transition: clip-path 0.75s cubic-bezier(0.22,1,0.36,1), opacity 0.45s ease;"
-        class="atlas-lb hidden fixed inset-0 z-[95] bg-black/93 backdrop-blur-md flex-col items-center justify-center gap-3.5 p-6"
-      >
-        <button
-          type="button"
-          id="lb-close-btn"
-          aria-label="Close"
-          class="absolute top-6 right-6 text-white/70 hover:text-[#e8b83a] transition-colors"
-        >
-          <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        class="atlas-lb hidden fixed inset-0 z-[95] bg-black/93 backdrop-blur-md flex-col items-center justify-center gap-3.5 p-6">
+        <button type="button" id="lb-close-btn" aria-label="Close"
+          class="absolute top-6 right-6 text-white/70 hover:text-[#e8b83a] transition-colors">
+          <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
         </button>
 
-        <button
-          type="button"
-          id="lb-prev-btn"
-          aria-label="Previous star"
-          class="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 w-11 h-11 border border-white/20 hover:border-[#e8b83a] hover:text-[#e8b83a] bg-black/60 flex items-center justify-center transition-colors"
-        >
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        <button type="button" id="lb-prev-btn" aria-label="Previous star"
+          class="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 w-11 h-11 border border-white/20 hover:border-[#e8b83a] hover:text-[#e8b83a] bg-black/60 flex items-center justify-center transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m15 18-6-6 6-6" />
+          </svg>
         </button>
 
-        <button
-          type="button"
-          id="lb-next-btn"
-          aria-label="Next star"
-          class="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 w-11 h-11 border border-white/20 hover:border-[#e8b83a] hover:text-[#e8b83a] bg-black/60 flex items-center justify-center transition-colors"
-        >
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        <button type="button" id="lb-next-btn" aria-label="Next star"
+          class="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 w-11 h-11 border border-white/20 hover:border-[#e8b83a] hover:text-[#e8b83a] bg-black/60 flex items-center justify-center transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 18 6-6-6-6" />
+          </svg>
         </button>
 
         <div id="lb-image-box"></div>
@@ -1492,17 +1470,17 @@
       <!-- ============================================================ -->
       <!--  EXPERIENCE DETAILS MODAL                                    -->
       <!-- ============================================================ -->
-      <div
-        id="job-modal"
-        class="hidden fixed inset-0 z-[95] bg-black/85 backdrop-blur-md items-center justify-center p-6"
-      >
-        <div class="bg-[#111111] border border-[#e8b83a]/40 max-w-lg w-full p-8 sm:p-10 relative shadow-[0_30px_90px_rgba(0,0,0,0.85)]">
-          <button
-            type="button"
-            aria-label="Close"
-            class="js-close-job-modal absolute top-6 right-6 text-[#777] hover:text-[#e8b83a] transition-colors"
-          >
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      <div id="job-modal"
+        class="hidden fixed inset-0 z-[95] bg-black/85 backdrop-blur-md items-center justify-center p-6">
+        <div
+          class="bg-[#111111] border border-[#e8b83a]/40 max-w-lg w-full p-8 sm:p-10 relative shadow-[0_30px_90px_rgba(0,0,0,0.85)]">
+          <button type="button" aria-label="Close"
+            class="js-close-job-modal absolute top-6 right-6 text-[#777] hover:text-[#e8b83a] transition-colors">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
           </button>
 
           <p id="job-modal-meta" class="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#e8b83a]"></p>
@@ -1513,28 +1491,26 @@
 
           <div class="mt-8 pt-5 border-t border-[#1e1e1e] flex items-center justify-between">
             <div class="flex items-center gap-2">
-              <button
-                type="button"
-                id="job-prev-btn"
+              <button type="button" id="job-prev-btn"
                 class="w-9 h-9 border border-[#2a2a2a] hover:border-[#e8b83a] hover:text-[#e8b83a] flex items-center justify-center transition-colors"
-                aria-label="Previous role"
-              >
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                aria-label="Previous role">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m15 18-6-6 6-6" />
+                </svg>
               </button>
-              <button
-                type="button"
-                id="job-next-btn"
+              <button type="button" id="job-next-btn"
                 class="w-9 h-9 border border-[#2a2a2a] hover:border-[#e8b83a] hover:text-[#e8b83a] flex items-center justify-center transition-colors"
-                aria-label="Next role"
-              >
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                aria-label="Next role">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
               </button>
             </div>
 
-            <button
-              type="button"
-              class="js-close-job-modal border border-[#e8b83a] text-[#e8b83a] hover:bg-[#e8b83a] hover:text-black text-[11px] font-semibold uppercase tracking-[0.2em] px-5 py-2 transition-colors"
-            >
+            <button type="button"
+              class="js-close-job-modal border border-[#e8b83a] text-[#e8b83a] hover:bg-[#e8b83a] hover:text-black text-[11px] font-semibold uppercase tracking-[0.2em] px-5 py-2 transition-colors">
               CLOSE
             </button>
           </div>
@@ -1549,4 +1525,5 @@
   <script src="./js/yinyang.js" defer></script>
   <script src="./js/app.js" defer></script>
 </body>
+
 </html>
