@@ -35,7 +35,7 @@
     </div>
 
     <!-- 2. Precision Dot + Contextual Label Ring Cursor -->
-    <div id="studio-cursor" class="hidden lg:block pointer-events-none fixed inset-0 z-[90]">
+    <div id="studio-cursor" style="z-index: 9999;" class="hidden lg:block pointer-events-none fixed inset-0">
       <div id="studio-cursor-ring"
         style="transition: width 0.35s cubic-bezier(.77,0,.18,1), height 0.35s cubic-bezier(.77,0,.18,1), margin 0.35s cubic-bezier(.77,0,.18,1), background 0.3s;"
         class="fixed left-0 top-0 rounded-full border border-[#e8b83a]/40 grid place-items-center w-[38px] h-[38px] -ml-[19px] -mt-[19px] bg-transparent">
@@ -1410,25 +1410,25 @@
       <!--  HOME ROLE DETAILS MODAL                                     -->
       <!-- ============================================================ -->
       <div id="role-modal"
-        class="hidden fixed inset-0 z-[95] items-center justify-center bg-black/80 backdrop-blur-sm p-4" role="dialog"
-        aria-modal="true" aria-labelledby="role-modal-title">
-        <div class="bg-[#141416] border border-[#e8b83a]/40 rounded-2xl max-w-xl w-full p-7 sm:p-9 shadow-2xl relative">
-          <button type="button" aria-label="Close modal"
-            class="js-close-role-modal absolute top-5 right-5 text-[#888] hover:text-[#e8b83a] atlas-mono text-sm px-2.5 py-1.5 rounded-lg">
-            ESC ✕
-          </button>
-          <p id="role-modal-period" class="atlas-mono text-[11px] uppercase tracking-[0.22em] text-[#e8b83a]"></p>
-          <h3 id="role-modal-title" class="atlas-display text-3xl text-white mt-2"></h3>
-          <p id="role-modal-subtitle" class="text-sm text-[#bbb] mt-1"></p>
-          <ul id="role-modal-bullets" class="mt-6 space-y-3 text-sm text-[#a6a29a] list-disc pl-5 leading-relaxed"></ul>
-          <div class="mt-7 pt-4 border-t border-white/[0.08] flex justify-end">
-            <button type="button"
-              class="js-close-role-modal px-5 py-2.5 bg-[#e8b83a] text-black text-xs font-semibold uppercase tracking-[0.18em] rounded-lg hover:bg-white transition-colors">
-              Close Dossier
-            </button>
-          </div>
-        </div>
-      </div>
+  class="hidden fixed inset-0 z-[95] items-center justify-center bg-black/80 backdrop-blur-sm p-4" role="dialog"
+  aria-modal="true" aria-labelledby="role-modal-title">
+  <div class="bg-[#141416] border border-[#e8b83a]/40 rounded-2xl max-w-xl w-full p-7 sm:p-9 shadow-2xl relative">
+    <button type="button" aria-label="Close modal" data-cur="Close"
+      class="js-close-role-modal cursor-pointer absolute top-5 right-5 text-[#888] hover:text-[#e8b83a] atlas-mono text-sm px-2.5 py-1.5 rounded-lg">
+      ESC ✕
+    </button>
+    <p id="role-modal-period" class="atlas-mono text-[11px] uppercase tracking-[0.22em] text-[#e8b83a]"></p>
+    <h3 id="role-modal-title" class="atlas-display text-3xl text-white mt-2"></h3>
+    <p id="role-modal-subtitle" class="text-sm text-[#bbb] mt-1"></p>
+    <ul id="role-modal-bullets" class="mt-6 space-y-3 text-sm text-[#a6a29a] list-disc pl-5 leading-relaxed"></ul>
+    <div class="mt-7 pt-4 border-t border-white/[0.08] flex justify-end">
+      <button type="button" data-cur="Close"
+        class="js-close-role-modal cursor-pointer px-5 py-2.5 bg-[#e8b83a] text-black text-xs font-semibold uppercase tracking-[0.18em] rounded-lg hover:bg-white transition-colors">
+        Close Dossier
+      </button>
+    </div>
+  </div>
+</div>
 
       <!-- ============================================================ -->
       <!--  STAR MAP CIRCULAR-IRIS LIGHTBOX                             -->
@@ -1524,6 +1524,257 @@
   <script src="./js/confetti.browser.js" defer></script>
   <script src="./js/yinyang.js" defer></script>
   <script src="./js/app.js" defer></script>
+  <script>
+    // =========================================================================
+    // 1. FULL-DOCUMENT RIGHT-CLICK BLOCKING
+    // =========================================================================
+    let blockedCount = 0;
+    let resetBadgeTimer = null;
+
+    document.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+
+      // Update live status pill to confirm right-click interception
+      blockedCount += 1;
+      const dot = document.getElementById("rc-dot");
+      const statusText = document.getElementById("rc-status-text");
+      if (dot && statusText) {
+        dot.classList.remove("bg-emerald-400");
+        dot.classList.add("bg-rose-500");
+        statusText.textContent = `RIGHT-CLICK BLOCKED (#${blockedCount})`;
+        clearTimeout(resetBadgeTimer);
+        resetBadgeTimer = setTimeout(() => {
+          dot.classList.remove("bg-rose-500");
+          dot.classList.add("bg-emerald-400");
+          statusText.textContent = "RIGHT-CLICK BLOCKED (FULL DOCUMENT)";
+        }, 1600);
+      }
+    });
+
+    // =========================================================================
+    // 2. PORTFOLIO NAVIGATION & INTERACTIVITY
+    // =========================================================================
+    const navButtons = document.querySelectorAll(".js-nav-link");
+    const panels = document.querySelectorAll("[data-page-panel]");
+    const cosmicIntro = document.getElementById("cosmic-intro");
+    const portfolioShell = document.getElementById("portfolio-shell");
+
+    function showPage(pageName) {
+      cosmicIntro.classList.add("hidden");
+      portfolioShell.classList.remove("hidden");
+      portfolioShell.classList.add("flex");
+
+      panels.forEach((panel) => {
+        if (panel.getAttribute("data-page-panel") === pageName) {
+          panel.classList.remove("hidden");
+        } else {
+          panel.classList.add("hidden");
+        }
+      });
+
+      navButtons.forEach((btn) => {
+        if (btn.getAttribute("data-page") === pageName) {
+          btn.classList.add("on", "text-[#e8b83a]");
+        } else {
+          btn.classList.remove("on", "text-[#e8b83a]");
+        }
+      });
+    }
+
+    navButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.getAttribute("data-page");
+        if (target) showPage(target);
+      });
+    });
+
+    document.querySelectorAll(".js-open-cosmic").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        portfolioShell.classList.add("hidden");
+        portfolioShell.classList.remove("flex");
+        cosmicIntro.classList.remove("hidden");
+      });
+    });
+
+    document.getElementById("enter-portfolio-btn")?.addEventListener("click", () => {
+      showPage("home");
+    });
+
+    // Live Kathmandu Clock
+    function updateClock() {
+      const clockEl = document.getElementById("studio-clock-time");
+      if (!clockEl) return;
+      try {
+        clockEl.textContent = new Date().toLocaleTimeString("en-US", {
+          timeZone: "Asia/Kathmandu",
+          hour12: false
+        });
+      } catch (_) {
+        clockEl.textContent = new Date().toTimeString().slice(0, 8);
+      }
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+
+    // Contact form handler
+    document.getElementById("contact-form")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("contact-sent-msg")?.classList.remove("hidden");
+      e.target.reset();
+    });
+
+    // =========================================================================
+    // 3. CUSTOM STUDIO CURSOR (z-index: 9999 VISIBLE ABOVE ALL MODALS)
+    // =========================================================================
+    const cursorDot = document.getElementById("studio-cursor-dot");
+    const cursorRing = document.getElementById("studio-cursor-ring");
+    const cursorLabel = document.getElementById("studio-cursor-label");
+
+    let mouseX = window.innerWidth / 2;
+    let mouseY = window.innerHeight / 2;
+    let ringX = mouseX;
+    let ringY = mouseY;
+
+    window.addEventListener("mousemove", (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      if (cursorDot) {
+        cursorDot.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0)`;
+      }
+
+      const target = e.target.closest("[data-cur], button, a, [role='button']");
+      if (cursorRing && cursorLabel) {
+        if (target) {
+          const labelText = target.getAttribute("data-cur");
+          cursorRing.style.width = labelText ? "68px" : "50px";
+          cursorRing.style.height = labelText ? "68px" : "50px";
+          cursorRing.style.marginLeft = labelText ? "-34px" : "-25px";
+          cursorRing.style.marginTop = labelText ? "-34px" : "-25px";
+          cursorRing.style.background = "rgba(232, 184, 58, 0.14)";
+          cursorRing.style.borderColor = "#e8b83a";
+          if (labelText) {
+            cursorLabel.textContent = labelText;
+            cursorLabel.classList.remove("hidden");
+          } else {
+            cursorLabel.classList.add("hidden");
+          }
+        } else {
+          cursorRing.style.width = "38px";
+          cursorRing.style.height = "38px";
+          cursorRing.style.marginLeft = "-19px";
+          cursorRing.style.marginTop = "-19px";
+          cursorRing.style.background = "transparent";
+          cursorRing.style.borderColor = "rgba(232, 184, 58, 0.7)";
+          cursorLabel.classList.add("hidden");
+        }
+      }
+    });
+
+    function animateCursorRing() {
+      ringX += (mouseX - ringX) * 0.22;
+      ringY += (mouseY - ringY) * 0.22;
+      if (cursorRing) {
+        cursorRing.style.transform = `translate3d(${ringX}px, ${ringY}px, 0)`;
+      }
+      requestAnimationFrame(animateCursorRing);
+    }
+    animateCursorRing();
+
+    // =========================================================================
+    // 4. ROLE DOSSIER MODAL LOGIC (#role-modal)
+    // =========================================================================
+    const roleDossiers = [
+      {
+        period: "SEP 2024 — PRESENT · LAINCHOUR, KATHMANDU, NEPAL",
+        title: "IME Life Insurance Company Limited",
+        subtitle: "Digital Insurance Operations & Corporate Underwriting Management",
+        bullets: [
+          "Managing online policy issuance, premium renewals, and policy revivals across digital channels.",
+          "Executing corporate and group policy underwriting, structured premium calculation, and endorsements.",
+          "Coordinating payment gateway integrations, transaction reconciliation, and system enhancements."
+        ]
+      },
+      {
+        period: "NOV 2020 — JUNE 2023 · SAMAKHUSI, KATHMANDU, NEPAL",
+        title: "Satkar Saving & Credit Co-operative Ltd.",
+        subtitle: "Front-Line Teller Operations & Member Account Services",
+        bullets: [
+          "Processed daily cash receipts, disbursements, and end-of-day vault cash balancing with zero discrepancies.",
+          "Handled member account onboarding, KYC verification, and savings ledger maintenance.",
+          "Delivered responsive counter support for deposit, remittance, and loan account inquiries."
+        ]
+      },
+      {
+        period: "MARCH 2016 – FEB 2017 · BANSHIDHAR MARG, KATHMANDU, NEPAL",
+        title: "Tech One Global Nepal Pvt Limited",
+        subtitle: "Administrative Operations & Customer Support",
+        bullets: [
+          "Followed up with customers and handled their queries",
+          "Developed and maintained the office filing system",
+          "Managed office supply orders and researched suppliers to identify cost-effective deals."
+        ]
+      },
+      {
+        period: "OCT 2015 — JAN 2016 · BAGBAZAR, KATHMANDU, NEPAL",
+        title: "Nepal Credit & Commerce Bank Limited",
+        subtitle: "Centralized Trade Finance & Financial Administration",
+        bullets: [
+          "Supported Letter of Credit (LC) and bank guarantee documentation and compliance verification.",
+          "Maintained structured trade finance registers and archival audit logs.",
+          "Assisted with centralized administrative reporting and inter-branch documentation."
+        ]
+      }
+    ];
+
+    const roleModal = document.getElementById("role-modal");
+    const rolePeriodEl = document.getElementById("role-modal-period");
+    const roleTitleEl = document.getElementById("role-modal-title");
+    const roleSubtitleEl = document.getElementById("role-modal-subtitle");
+    const roleBulletsEl = document.getElementById("role-modal-bullets");
+
+    function openRoleModal(index) {
+      const data = roleDossiers[index] || roleDossiers[2];
+      rolePeriodEl.textContent = data.period;
+      roleTitleEl.textContent = data.title;
+      roleSubtitleEl.textContent = data.subtitle;
+      roleBulletsEl.innerHTML = data.bullets.map((item) => `<li>${item}</li>`).join("");
+      roleModal.classList.remove("hidden");
+      roleModal.classList.add("flex");
+    }
+
+    function closeRoleModal() {
+      roleModal.classList.add("hidden");
+      roleModal.classList.remove("flex");
+    }
+
+    document.querySelectorAll("[data-home-role]").forEach((card) => {
+      card.addEventListener("click", () => {
+        const idx = parseInt(card.getAttribute("data-home-role"), 10);
+        openRoleModal(idx);
+      });
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          const idx = parseInt(card.getAttribute("data-home-role"), 10);
+          openRoleModal(idx);
+        }
+      });
+    });
+
+    document.querySelectorAll(".js-close-role-modal").forEach((btn) => {
+      btn.addEventListener("click", closeRoleModal);
+    });
+
+    roleModal?.addEventListener("click", (e) => {
+      if (e.target === roleModal) closeRoleModal();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !roleModal.classList.contains("hidden")) {
+        closeRoleModal();
+      }
+    });
+  </script>
 </body>
 
 </html>
