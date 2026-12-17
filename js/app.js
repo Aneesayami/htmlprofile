@@ -1144,6 +1144,33 @@
     const enterBtn = document.getElementById("enter-portfolio-btn");
     if (enterBtn) enterBtn.addEventListener("click", enterPortfolio);
 
+    let toastTimer = null;
+    const toastBanner = document.getElementById("home-toast");
+    const toastMessage = document.getElementById("home-toast-message");
+    function showHomeToast(message) {
+      if (!toastBanner || !toastMessage) return;
+      toastMessage.textContent = message;
+      toastBanner.classList.remove("translate-y-24", "opacity-0");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        toastBanner.classList.add("translate-y-24", "opacity-0");
+      }, 2800);
+    }
+
+    document
+      .querySelectorAll("[data-social-url], [data-social-message]")
+      .forEach(function (button) {
+        button.addEventListener("click", function () {
+          if (button.dataset.socialMessage) return;
+          const url = button.dataset.socialUrl;
+          if (url.startsWith("viber://")) {
+            window.location.href = url;
+            return;
+          }
+          window.open(url, "_blank", "noopener,noreferrer");
+        });
+      });
+
     // Cosmic 3D replay buttons
     document.querySelectorAll(".js-open-cosmic").forEach(function (btn) {
       btn.addEventListener("click", openCosmicIntro);
@@ -1159,18 +1186,10 @@
       });
 
     // Home Download CV button + toast
-    let toastTimer = null;
     const downloadBtn = document.getElementById("home-download-cv-btn");
-    const toastBanner = document.getElementById("home-toast");
     if (downloadBtn) {
       downloadBtn.addEventListener("click", function () {
-        if (toastBanner) {
-          toastBanner.classList.remove("translate-y-24", "opacity-0");
-          if (toastTimer) clearTimeout(toastTimer);
-          toastTimer = setTimeout(function () {
-            toastBanner.classList.add("translate-y-24", "opacity-0");
-          }, 2800);
-        }
+        showHomeToast("Downloading CV dossier...");
         const a = document.createElement("a");
         a.href = PROFILE.cv;
         a.download = "Anish_Manandhar_Resume.pdf";

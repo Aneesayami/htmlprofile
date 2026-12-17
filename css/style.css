@@ -2069,7 +2069,7 @@ video {
 }
 
 .uppercase {
-  text-transform: uppercase;
+  text-transform:none;
 }
 
 .italic {
@@ -2724,7 +2724,7 @@ body {
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
+  text-transform: none;
   overflow: hidden;
   height: 1.55em;
   line-height: 1.55em;
@@ -3764,5 +3764,67 @@ input[type=range].cosmic-slider::-webkit-slider-thumb {
 
   .xl\:text-\[74px\] {
     font-size: 74px;
+  }
+}
+
+.social-link {
+  position: relative;
+  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.social-link:hover,
+.social-link:focus-visible {
+  box-shadow: 0 0 8px rgba(232, 184, 58, 0.6), 0 0 18px rgba(232, 184, 58, 0.28);
+}
+
+.social-link__tooltip {
+  position: absolute;
+  z-index: 20;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  padding: 8px 12px;
+  border: 1px solid rgba(232, 184, 58, 0.65);
+  border-radius: 8px;
+  background: #111;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  color: #f2efe9;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: none;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, 4px);
+  transition: opacity 180ms ease, transform 180ms ease, visibility 180ms ease;
+}
+
+.social-link__tooltip::after {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 1px solid rgba(232, 184, 58, 0.65);
+  border-bottom: 1px solid rgba(232, 184, 58, 0.65);
+  background: #111;
+  content: "";
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.social-link:hover .social-link__tooltip,
+.social-link:focus-visible .social-link__tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-link,
+  .social-link__tooltip {
+    transition: none;
   }
 }

@@ -14,6 +14,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@300;400;500;600;700&display=swap"
     rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
   <!-- Compiled Static CSS -->
   <link rel="stylesheet" href="./css/style.css" />
@@ -316,9 +317,10 @@
 
           <!-- Toast Notification Banner -->
           <div id="home-toast"
+            role="status" aria-live="polite"
             class="fixed bottom-6 right-6 z-[96] translate-y-24 opacity-0 transition-all duration-300 pointer-events-none bg-[#141414] border border-[#e8b83a] px-5 py-3 rounded-lg shadow-2xl flex items-center gap-3 text-xs tracking-wider">
             <span class="w-2 h-2 rounded-full bg-[#e8b83a]"></span>
-            <span class="text-[#f2efe9] font-medium">Downloading CV dossier...</span>
+            <span id="home-toast-message" class="text-[#f2efe9] font-medium">Downloading CV dossier...</span>
           </div>
 
           <!-- SECTION 1: HERO — DIGITAL & CORPORATE INSURANCE -->
@@ -368,6 +370,44 @@
                     </svg>
                     <span>Download CV</span>
                   </button>
+                  <div class="flex items-center gap-3" aria-label="Social media links">
+                    <button type="button" data-social-url="https://www.instagram.com/aneesayami/" aria-label="Instagram"
+                      aria-describedby="social-tooltip-instagram"
+                      class="social-link inline-flex items-center justify-center w-11 h-11 border border-[#e8b83a]/40 rounded-md bg-[#e8b83a]/[0.03] text-[#e8b83a] hover:border-[#f0cf65] hover:bg-[#e8b83a]/[0.12] hover:text-[#f0cf65] transition-colors cursor-pointer">
+                      <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                      <span class="social-link__tooltip" id="social-tooltip-instagram" role="tooltip">Instagram</span>
+                    </button>
+                    <button type="button" data-social-url="https://wa.me/9779803088104" aria-label="WhatsApp"
+                      aria-describedby="social-tooltip-whatsapp"
+                      class="social-link inline-flex items-center justify-center w-11 h-11 border border-[#e8b83a]/40 rounded-md bg-[#e8b83a]/[0.03] text-[#e8b83a] hover:border-[#f0cf65] hover:bg-[#e8b83a]/[0.12] hover:text-[#f0cf65] transition-colors cursor-pointer">
+                      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                      <span class="social-link__tooltip" id="social-tooltip-whatsapp" role="tooltip">WhatsApp</span>
+                    </button>
+                    <button type="button" data-social-message="Facebook - Soon" aria-label="Facebook"
+                      aria-describedby="social-tooltip-facebook"
+                      class="social-link inline-flex items-center justify-center w-11 h-11 border border-[#e8b83a]/40 rounded-md bg-[#e8b83a]/[0.03] text-[#e8b83a] hover:border-[#f0cf65] hover:bg-[#e8b83a]/[0.12] hover:text-[#f0cf65] transition-colors cursor-pointer">
+                      <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                      <span class="social-link__tooltip" id="social-tooltip-facebook" role="tooltip">Facebook - Soon</span>
+                    </button>
+                    <button type="button" data-social-url="https://www.linkedin.com/in/anish-manandhar-4a11a3429/" aria-label="LinkedIn"
+                      aria-describedby="social-tooltip-linkedin"
+                      class="social-link inline-flex items-center justify-center w-11 h-11 border border-[#e8b83a]/40 rounded-md bg-[#e8b83a]/[0.03] text-[#e8b83a] hover:border-[#f0cf65] hover:bg-[#e8b83a]/[0.12] hover:text-[#f0cf65] transition-colors cursor-pointer">
+                      <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                      <span class="social-link__tooltip" id="social-tooltip-linkedin" role="tooltip">LinkedIn</span>
+                    </button>
+                    <button type="button" data-social-url="viber://chat?number=%2B9779803088104" aria-label="Viber"
+                      aria-describedby="social-tooltip-viber"
+                      class="social-link inline-flex items-center justify-center w-11 h-11 border border-[#e8b83a]/40 rounded-md bg-[#e8b83a]/[0.03] text-[#e8b83a] hover:border-[#f0cf65] hover:bg-[#e8b83a]/[0.12] hover:text-[#f0cf65] transition-colors cursor-pointer">
+                      <i class="fa-brands fa-viber" aria-hidden="true"></i>
+                      <span class="social-link__tooltip" id="social-tooltip-viber" role="tooltip">Viber</span>
+                    </button>
+                    <button type="button" data-social-message="Twitter - Soon" aria-label="Twitter"
+                      aria-describedby="social-tooltip-twitter"
+                      class="social-link inline-flex items-center justify-center w-11 h-11 border border-[#e8b83a]/40 rounded-md bg-[#e8b83a]/[0.03] text-[#e8b83a] hover:border-[#f0cf65] hover:bg-[#e8b83a]/[0.12] hover:text-[#f0cf65] transition-colors cursor-pointer">
+                      <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+                      <span class="social-link__tooltip" id="social-tooltip-twitter" role="tooltip">Twitter - Soon</span>
+                    </button>
+                  </div>
                 </div>
 
                 <div
